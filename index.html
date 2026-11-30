@@ -1,0 +1,2230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Thẻ Meta SEO chuẩn tìm kiếm Google -->
+    <title>N-CLASS | Nền Tảng Học Tập Trực Tuyến Thông Minh, Trắc Nghiệm & Tiếng Anh 12 Global Success</title>
+    <meta name="description" content="N-CLASS là website học tập trực tuyến công khai bằng tiếng Việt: kho tài liệu PDF/Word, trắc nghiệm tự chấm điểm, Tiếng Anh 12 Global Success GDPT 2018 (10 Unit & Review 1-4), flashcard 3D, thời khóa biểu, mục tiêu, bảng xếp hạng và gia sư AI.">
+    <meta name="keywords" content="N-CLASS, học tập trực tuyến, trắc nghiệm tự chấm điểm, Tiếng Anh 12 Global Success, GDPT 2018, tài liệu PDF Word, flashcard từ vựng, AI hỗ trợ học tập, bảng xếp hạng học tập">
+    <meta name="author" content="N-CLASS Education Platform">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://nclass.edu.vn/">
+
+    <!-- Open Graph Metadata (Chia sẻ mạng xã hội & xem trước liên kết) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:site_name" content="N-CLASS">
+    <meta property="og:title" content="N-CLASS | Nền Tảng Học Tập Trực Tuyến Thông Minh & Tiếng Anh 12 Global Success">
+    <meta property="og:description" content="Học tập chủ động cùng N-CLASS: tra cứu Tiếng Anh 12 Global Success, luyện trắc nghiệm tự chấm điểm, kho tài liệu PDF/Word, flashcard 3D và gia sư AI bảo mật.">
+    <meta property="og:url" content="https://nclass.edu.vn/">
+    <meta property="og:image" content="https://placehold.co/1200x630/4f46e5/ffffff?text=N-CLASS+Smart+Learning">
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="N-CLASS | Nền Tảng Học Tập Trực Tuyến Thông Minh">
+    <meta name="twitter:description" content="Kho tài liệu PDF/Word, trắc nghiệm tự chấm điểm, Tiếng Anh 12 Global Success, flashcard 3D và AI hỗ trợ học tập.">
+    <meta name="twitter:image" content="https://placehold.co/1200x630/4f46e5/ffffff?text=N-CLASS+Smart+Learning">
+
+    <!-- Structured Data (JSON-LD) cho Website Giáo dục trên Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "N-CLASS",
+      "url": "https://nclass.edu.vn/",
+      "description": "Nền tảng học tập trực tuyến công khai tích hợp kho tài liệu PDF/Word, trắc nghiệm tự chấm điểm, Tiếng Anh 12 Global Success, flashcard 3D, quản lý mục tiêu, bảng xếp hạng và trợ lý AI.",
+      "inLanguage": "vi-VN",
+      "areaServed": "VN",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "VND"
+      }
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font chữ tiếng Việt hiện đại -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #f8fafc; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        .perspective-1000 { perspective: 1000px; }
+        .transform-style-3d { transform-style: preserve-3d; transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+        .backface-hidden { backface-visibility: hidden; }
+        .rotate-y-180 { transform: rotateY(180deg); }
+
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.55; }
+        }
+        .animate-pulse-soft { animation: pulse-soft 2s infinite; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+    <!-- Thông báo nổi (Toast) thay thế hoàn toàn alert() / confirm() -->
+    <div id="toast-container" aria-live="polite" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- Modal hệ thống -->
+    <div id="modal-backdrop" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-40 hidden items-center justify-center p-4" role="dialog" aria-modal="true">
+        <div id="modal-content" class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full overflow-hidden border border-slate-100"></div>
+    </div>
+
+    <div class="min-h-screen flex flex-col lg:flex-row">
+        <!-- Thanh điều hướng bên trái -->
+        <aside id="sidebar" class="fixed inset-y-0 left-0 z-30 w-72 bg-white border-r border-slate-200/80 transform -translate-x-full lg:translate-x-0 lg:static lg:inset-auto transition-transform duration-300 ease-in-out flex flex-col shrink-0">
+            <div class="h-16 flex items-center justify-between px-6 border-b border-slate-100">
+                <a href="#dashboard" onclick="switchTab('dashboard'); return false;" class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-xl shadow-md shadow-indigo-200">
+                        N
+                    </div>
+                    <div>
+                        <span class="font-bold text-lg tracking-tight bg-gradient-to-r from-blue-700 to-indigo-600 bg-clip-text text-transparent">N-CLASS</span>
+                        <span class="block text-[10px] font-medium text-slate-400 uppercase tracking-wider">Public Learning Hub</span>
+                    </div>
+                </a>
+                <button id="close-sidebar-btn" type="button" class="lg:hidden p-2 text-slate-400 hover:text-slate-600 rounded-lg" aria-label="Đóng menu">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <nav class="flex-1 overflow-y-auto py-4 px-3 space-y-1" aria-label="Điều hướng phân hệ N-CLASS">
+                <button type="button" data-tab="dashboard" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium bg-indigo-50 text-indigo-700 transition-all">
+                    <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+                    <span>Tổng quan & Thống kê</span>
+                </button>
+                <button type="button" data-tab="english12" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition-all">
+                    <i data-lucide="book-open-check" class="w-5 h-5 text-blue-600"></i>
+                    <span class="flex-1 text-left">Tiếng Anh 12 - Global Success</span>
+                    <span class="px-2 py-0.5 text-[10px] font-bold bg-blue-100 text-blue-700 rounded-full">GDPT 2018</span>
+                </button>
+                <button type="button" data-tab="documents" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition-all">
+                    <i data-lucide="file-text" class="w-5 h-5"></i>
+                    <span>Kho tài liệu PDF/Word</span>
+                </button>
+                <button type="button" data-tab="quiz" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition-all">
+                    <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                    <span>Trắc nghiệm tự chấm điểm</span>
+                </button>
+                <button type="button" data-tab="schedule" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition-all">
+                    <i data-lucide="calendar-clock" class="w-5 h-5"></i>
+                    <span>Thời khóa biểu thông minh</span>
+                </button>
+                <button type="button" data-tab="ai-tutor" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition-all">
+                    <i data-lucide="bot" class="w-5 h-5 text-indigo-600"></i>
+                    <span class="flex-1 text-left">AI Hỗ trợ học tập</span>
+                    <span class="px-2 py-0.5 text-[10px] font-semibold bg-indigo-100 text-indigo-700 rounded-full">AI</span>
+                </button>
+                <button type="button" data-tab="flashcards" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition-all">
+                    <i data-lucide="layers" class="w-5 h-5"></i>
+                    <span>Flashcard học từ vựng</span>
+                </button>
+                <button type="button" data-tab="goals" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition-all">
+                    <i data-lucide="target" class="w-5 h-5"></i>
+                    <span>Quản lý mục tiêu</span>
+                </button>
+                <button type="button" data-tab="leaderboard" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition-all">
+                    <i data-lucide="trophy" class="w-5 h-5 text-amber-500"></i>
+                    <span>Bảng xếp hạng học tập</span>
+                </button>
+                <button type="button" data-tab="account" class="nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition-all">
+                    <i data-lucide="shield-check" class="w-5 h-5 text-emerald-600"></i>
+                    <span>Tài khoản & Bảo mật</span>
+                </button>
+            </nav>
+
+            <div class="p-4 m-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <div class="flex items-center gap-2 text-xs font-semibold text-emerald-700 mb-1">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>Bảo mật đa lớp & Chuẩn SEO</span>
+                </div>
+                <p class="text-[11px] text-slate-500 leading-relaxed">
+                    Lọc XSS, kiểm tra định dạng tệp PDF/Word và cô lập dữ liệu theo từng tài khoản.
+                </p>
+            </div>
+        </aside>
+
+        <!-- Khu vực nội dung chính -->
+        <div class="flex-1 flex flex-col min-w-0">
+            <header class="h-16 bg-white/90 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-20 px-4 sm:px-8 flex items-center justify-between">
+                <div class="flex items-center gap-3 min-w-0">
+                    <button id="open-sidebar-btn" type="button" class="lg:hidden p-2 text-slate-600 hover:bg-slate-100 rounded-xl" aria-label="Mở menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                    <h1 id="page-title" class="text-base sm:text-xl font-bold text-slate-800 truncate">Tổng quan & Thống kê</h1>
+                </div>
+
+                <div class="flex items-center gap-2.5 sm:gap-4 shrink-0">
+                    <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 bg-amber-50 border border-amber-200/60 text-amber-700 rounded-full text-xs font-semibold">
+                        <i data-lucide="flame" class="w-4 h-4 fill-amber-500 text-amber-500"></i>
+                        <span id="header-streak">7 ngày</span>
+                    </div>
+                    <div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 bg-indigo-50 border border-indigo-200/60 text-indigo-700 rounded-full text-xs font-semibold">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-indigo-600"></i>
+                        <span id="header-points">1,250 XP</span>
+                    </div>
+
+                    <button id="header-profile-btn" type="button" class="flex items-center gap-2 pl-2 pr-3 py-1.5 rounded-full hover:bg-slate-100 border border-slate-200/80 transition-all">
+                        <div id="header-avatar" class="w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold text-xs">
+                            MA
+                        </div>
+                        <div class="text-left hidden md:block">
+                            <div id="header-username" class="text-xs font-semibold text-slate-800 leading-tight">Minh Anh</div>
+                            <div id="header-auth-status" class="text-[10px] text-emerald-600 font-medium">Phiên bảo mật</div>
+                        </div>
+                    </button>
+                </div>
+            </header>
+
+            <main class="flex-1 p-4 sm:p-8 max-w-7xl w-full mx-auto space-y-8">
+
+                <!-- 1. TỔNG QUAN & THỐNG KÊ -->
+                <section id="view-dashboard" class="view-section space-y-6">
+                    <div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 p-6 sm:p-8 text-white shadow-lg shadow-indigo-200/50">
+                        <div class="relative z-10 max-w-2xl">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md text-xs font-medium mb-3">
+                                <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i> Nền tảng học tập trực tuyến công khai N-CLASS
+                            </span>
+                            <h2 class="text-2xl sm:text-3xl font-bold mb-2">Chào mừng trở lại, <span id="welcome-name">Minh Anh</span>!</h2>
+                            <p class="text-indigo-100 text-sm sm:text-base mb-5">
+                                Khám phá kho tài liệu PDF/Word, ôn luyện Tiếng Anh 12 Global Success (GDPT 2018), làm trắc nghiệm tự chấm điểm và trao đổi cùng Gia sư AI.
+                            </p>
+                            <div class="flex flex-wrap gap-3">
+                                <button type="button" onclick="switchTab('english12')" class="px-5 py-2.5 bg-white text-indigo-700 font-semibold text-sm rounded-xl hover:bg-indigo-50 transition-all shadow-sm flex items-center gap-2">
+                                    <i data-lucide="book-open-check" class="w-4 h-4"></i> Tiếng Anh 12 Global Success
+                                </button>
+                                <button type="button" onclick="switchTab('quiz')" class="px-5 py-2.5 bg-indigo-500/40 hover:bg-indigo-500/60 border border-white/25 text-white font-semibold text-sm rounded-xl transition-all flex items-center gap-2">
+                                    <i data-lucide="play" class="w-4 h-4"></i> Làm bài trắc nghiệm
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="award" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-medium text-slate-500">Điểm trung bình chung</p>
+                                <h3 id="stat-avg-score" class="text-2xl font-bold text-slate-800">8.6 / 10</h3>
+                                <span class="text-[11px] text-emerald-600 font-medium">Cập nhật tự động</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="flame" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-medium text-slate-500">Chuỗi ngày học (Streak)</p>
+                                <h3 id="stat-streak" class="text-2xl font-bold text-slate-800">7 Ngày</h3>
+                                <span class="text-[11px] text-amber-600 font-medium">Duy trì đều đặn</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="sparkles" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-medium text-slate-500">Điểm tích lũy (XP)</p>
+                                <h3 id="stat-xp" class="text-2xl font-bold text-slate-800">1,250 XP</h3>
+                                <span class="text-[11px] text-indigo-600 font-medium">Xếp hạng trực tiếp</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-square" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-medium text-slate-500">Mục tiêu hoàn thành</p>
+                                <h3 id="stat-goals" class="text-2xl font-bold text-slate-800">1 / 3</h3>
+                                <span class="text-[11px] text-slate-500 font-medium">Theo dõi lộ trình</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <div class="lg:col-span-2 bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+                            <div class="flex items-center justify-between mb-4">
+                                <div>
+                                    <h3 class="font-bold text-slate-800">Biểu đồ điểm số 7 ngày gần nhất</h3>
+                                    <p class="text-xs text-slate-500">Theo dõi tiến độ học tập theo thời gian</p>
+                                </div>
+                                <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-lg text-xs font-medium">Tuần này</span>
+                            </div>
+                            <div class="h-64 w-full">
+                                <canvas id="learningChart"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <h3 class="font-bold text-slate-800 mb-1">Năng lực theo môn học</h3>
+                                <p class="text-xs text-slate-500 mb-5">Điểm trung bình các bài kiểm tra</p>
+                                <div id="subject-progress-list" class="space-y-4"></div>
+                            </div>
+                            <button type="button" onclick="switchTab('quiz')" class="mt-6 w-full py-2.5 bg-slate-50 hover:bg-slate-100 text-indigo-600 font-semibold text-xs rounded-xl border border-slate-200/80 transition-all">
+                                Làm bài kiểm tra tăng điểm →
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 10. TIẾNG ANH 12 - GLOBAL SUCCESS (GDPT 2018) -->
+                <section id="view-english12" class="view-section hidden space-y-6">
+                    <div class="rounded-3xl bg-gradient-to-r from-blue-700 via-blue-600 to-indigo-700 p-6 sm:p-8 text-white shadow-md">
+                        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                            <div class="max-w-2xl">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-xs font-semibold mb-3">
+                                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Chương trình GDPT 2018 • Đầy đủ 10 Unit & Review 1–4
+                                </span>
+                                <h2 class="text-2xl sm:text-3xl font-bold mb-2">Tiếng Anh 12 — Global Success</h2>
+                                <p class="text-blue-100 text-xs sm:text-sm leading-relaxed">
+                                    Tra cứu từ vựng chuẩn IPA, công thức ngữ pháp trọng tâm, định hướng Writing/Speaking, đồng bộ trực tiếp sang Flashcard 3D và luyện trắc nghiệm tự chấm điểm.
+                                </p>
+                            </div>
+                            <div class="flex flex-wrap gap-2.5 shrink-0">
+                                <button type="button" onclick="switchTab('quiz')" class="px-4 py-2.5 bg-white text-blue-700 font-semibold text-xs sm:text-sm rounded-xl hover:bg-blue-50 transition-all flex items-center gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i> Thi thử Global Success
+                                </button>
+                                <button type="button" onclick="askAiGlobalSuccess()" class="px-4 py-2.5 bg-blue-500/40 hover:bg-blue-500/60 border border-white/25 text-white font-medium text-xs sm:text-sm rounded-xl transition-all flex items-center gap-2">
+                                    <i data-lucide="bot" class="w-4 h-4"></i> Hỏi AI Ngữ pháp 12
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm grid grid-cols-1 sm:grid-cols-12 gap-3">
+                        <div class="sm:col-span-5 relative">
+                            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                            <input type="text" id="gs12-search" placeholder="Tra cứu từ vựng, ngữ pháp, tên Unit..." class="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white">
+                        </div>
+                        <div class="sm:col-span-4">
+                            <select id="gs12-filter-unit" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="ALL">Tất cả 10 Unit & Review 1–4</option>
+                                <option value="Unit 1">Unit 1: Life stories we admire</option>
+                                <option value="Unit 2">Unit 2: A multicultural world</option>
+                                <option value="Unit 3">Unit 3: Green living</option>
+                                <option value="Unit 4">Unit 4: Urbanisation</option>
+                                <option value="Unit 5">Unit 5: The world of work</option>
+                                <option value="Unit 6">Unit 6: Artificial Intelligence</option>
+                                <option value="Unit 7">Unit 7: The world of mass media</option>
+                                <option value="Unit 8">Unit 8: Wildlife conservation</option>
+                                <option value="Unit 9">Unit 9: Career paths</option>
+                                <option value="Unit 10">Unit 10: Lifelong learning</option>
+                                <option value="Review">Review 1 – 4 (Tổng ôn học kỳ)</option>
+                            </select>
+                        </div>
+                        <div class="sm:col-span-3">
+                            <select id="gs12-filter-category" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="ALL">Tất cả loại tài liệu</option>
+                                <option value="Từ vựng & Phiên âm">Từ vựng & Phiên âm</option>
+                                <option value="Ngữ pháp trọng tâm">Ngữ pháp trọng tâm</option>
+                                <option value="Đề kiểm tra & Sách bài tập">Đề kiểm tra & Sách bài tập</option>
+                                <option value="Bài mẫu Writing/Speaking">Bài mẫu Writing/Speaking</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="gs12-units-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+                </section>
+
+                <!-- 2. KHO TÀI LIỆU PDF / WORD -->
+                <section id="view-documents" class="view-section hidden space-y-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div>
+                            <h2 class="text-lg font-bold text-slate-800">Kho Tài Liệu PDF / Word</h2>
+                            <p class="text-xs text-slate-500">Tìm kiếm, lọc, xem trước, tải xuống và tải lên tệp PDF/DOCX có kiểm duyệt an toàn</p>
+                        </div>
+                        <button type="button" onclick="openUploadDocModal()" class="px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm rounded-xl shadow-sm flex items-center justify-center gap-2 transition-all">
+                            <i data-lucide="upload-cloud" class="w-4 h-4"></i> Tải lên tài liệu
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                        <div class="sm:col-span-6 relative">
+                            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                            <input type="text" id="doc-search" placeholder="Tìm kiếm tên tài liệu, nội dung tóm tắt..." class="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <div class="sm:col-span-3">
+                            <select id="doc-filter-subject" class="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <option value="ALL">Tất cả môn học</option>
+                                <option value="Toán học">Toán học</option>
+                                <option value="Tiếng Anh">Tiếng Anh</option>
+                                <option value="Hóa học">Hóa học</option>
+                                <option value="Ngữ văn">Ngữ văn</option>
+                                <option value="Vật lý">Vật lý</option>
+                            </select>
+                        </div>
+                        <div class="sm:col-span-3">
+                            <select id="doc-filter-type" class="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                <option value="ALL">Tất cả định dạng</option>
+                                <option value="PDF">PDF (.pdf)</option>
+                                <option value="DOCX">Word (.docx / .doc)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="documents-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+                </section>
+
+                <!-- 3. TRẮC NGHIỆM TỰ CHẤM ĐIỂM -->
+                <section id="view-quiz" class="view-section hidden space-y-6">
+                    <div id="quiz-lobby" class="space-y-6">
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+                            <h2 class="text-lg font-bold text-slate-800 mb-1">Trắc Nghiệm Tự Chấm Điểm</h2>
+                            <p class="text-xs text-slate-500">Đồng hồ đếm ngược thời gian, chấm điểm tức thì, giải thích chi tiết từng câu và cộng XP vào hồ sơ.</p>
+                        </div>
+                        <div id="quiz-topics-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+                    </div>
+
+                    <div id="quiz-active" class="hidden max-w-3xl mx-auto bg-white rounded-3xl border border-slate-200/80 shadow-sm overflow-hidden">
+                        <div class="bg-slate-900 text-white px-6 py-4 flex items-center justify-between gap-3">
+                            <div>
+                                <span id="quiz-active-subject" class="text-xs font-medium text-indigo-300 uppercase tracking-wider">Môn học</span>
+                                <h3 id="quiz-active-title" class="font-bold text-base sm:text-lg">Tên đề thi</h3>
+                            </div>
+                            <div class="flex items-center gap-2 bg-white/10 px-3.5 py-1.5 rounded-xl font-mono text-sm font-bold text-amber-300 shrink-0">
+                                <i data-lucide="timer" class="w-4 h-4"></i>
+                                <span id="quiz-timer">04:00</span>
+                            </div>
+                        </div>
+                        <div id="quiz-questions-container" class="p-6 space-y-6"></div>
+                        <div class="px-6 py-4 bg-slate-50 border-t border-slate-200/80 flex items-center justify-between">
+                            <button type="button" onclick="cancelQuiz()" class="px-4 py-2 text-slate-600 hover:text-slate-900 text-sm font-medium">Hủy bài làm</button>
+                            <button type="button" onclick="submitQuiz()" class="px-6 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm rounded-xl shadow-md transition-all">
+                                Nộp bài & Chấm điểm
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="quiz-result" class="hidden max-w-3xl mx-auto space-y-6">
+                        <div class="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm text-center">
+                            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="award" class="w-8 h-8"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-slate-800 mb-1">Hoàn thành bài kiểm tra!</h3>
+                            <p class="text-sm text-slate-500 mb-6">Điểm số và XP đã được cập nhật vào hồ sơ học tập của bạn.</p>
+                            <div class="inline-flex flex-wrap items-center justify-center gap-6 bg-slate-50 px-8 py-4 rounded-2xl border border-slate-200/80 mb-6">
+                                <div>
+                                    <span class="block text-xs text-slate-500">Điểm số</span>
+                                    <span id="result-score" class="text-3xl font-bold text-indigo-600">8.0</span>
+                                </div>
+                                <div class="h-10 w-px bg-slate-200 hidden sm:block"></div>
+                                <div>
+                                    <span class="block text-xs text-slate-500">Số câu đúng</span>
+                                    <span id="result-correct" class="text-xl font-bold text-slate-800">4 / 5</span>
+                                </div>
+                                <div class="h-10 w-px bg-slate-200 hidden sm:block"></div>
+                                <div>
+                                    <span class="block text-xs text-slate-500">Thưởng XP</span>
+                                    <span id="result-xp" class="text-xl font-bold text-emerald-600">+140 XP</span>
+                                </div>
+                            </div>
+                            <div>
+                                <button type="button" onclick="resetQuizLobby()" class="px-6 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm rounded-xl transition-all">
+                                    Quay lại danh sách đề thi
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-sm space-y-4">
+                            <h4 class="font-bold text-slate-800">Giải thích chi tiết từng câu hỏi</h4>
+                            <div id="result-explanations" class="space-y-4"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. THỜI KHÓA BIỂU THÔNG MINH -->
+                <section id="view-schedule" class="view-section hidden space-y-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <h2 class="text-lg font-bold text-slate-800">Thời Khóa Biểu Thông Minh</h2>
+                            <p class="text-xs text-slate-500">Nhắc nhở tiết học sắp tới, thêm/xóa lịch học và đánh dấu hoàn thành</p>
+                        </div>
+                        <button type="button" onclick="openAddScheduleModal()" class="px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm rounded-xl shadow-sm flex items-center justify-center gap-2">
+                            <i data-lucide="plus" class="w-4 h-4"></i> Thêm lịch học
+                        </button>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200/80 p-4 rounded-2xl flex items-center justify-between gap-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0">
+                                <i data-lucide="bell-ring" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Nhắc nhở tiết học tiếp theo</span>
+                                <p id="upcoming-class-text" class="text-sm font-semibold text-slate-800">Tiếng Anh: Luyện kỹ năng Đọc hiểu (Thứ Tư, 20:00 - 21:30)</p>
+                            </div>
+                        </div>
+                        <span class="px-3 py-1 bg-white text-amber-700 font-semibold text-xs rounded-lg border border-amber-200 shrink-0">Thông minh</span>
+                    </div>
+
+                    <div id="schedule-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+                </section>
+
+                <!-- 5. AI HỖ TRỢ HỌC TẬP -->
+                <section id="view-ai-tutor" class="view-section hidden">
+                    <div class="bg-white rounded-3xl border border-slate-200/80 shadow-sm overflow-hidden flex flex-col h-[calc(100vh-11rem)] min-h-[500px]">
+                        <div class="px-6 py-4 bg-gradient-to-r from-indigo-600 to-blue-600 text-white flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-2xl bg-white/20 flex items-center justify-center">
+                                    <i data-lucide="bot" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-base">Gia Sư AI N-CLASS</h3>
+                                    <p class="text-xs text-indigo-100 flex items-center gap-1.5">
+                                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Giải bài tập, ngữ pháp Tiếng Anh 12 & tóm tắt kiến thức
+                                    </p>
+                                </div>
+                            </div>
+                            <button type="button" onclick="clearAiChat()" class="px-3 py-1.5 bg-white/15 hover:bg-white/25 rounded-xl text-xs font-medium transition-all">
+                                Làm mới chat
+                            </button>
+                        </div>
+
+                        <div class="px-4 py-2.5 bg-slate-50 border-b border-slate-200/80 flex items-center gap-2 overflow-x-auto">
+                            <span class="text-xs font-medium text-slate-500 shrink-0">Gợi ý:</span>
+                            <button type="button" onclick="sendQuickPrompt('Tóm tắt ngữ pháp Tiếng Anh 12 Global Success: So sánh kép (Double comparatives) và Thể sai khiến (Causatives)')" class="px-3 py-1 bg-white hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-200 rounded-full text-xs shrink-0 transition-all">
+                                Ngữ pháp Anh 12 Global Success
+                            </button>
+                            <button type="button" onclick="sendQuickPrompt('Giải chi tiết phương trình x^2 - 5x + 6 = 0 và nêu cách nhẩm nghiệm')" class="px-3 py-1 bg-white hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-200 rounded-full text-xs shrink-0 transition-all">
+                                Giải Toán từng bước
+                            </button>
+                            <button type="button" onclick="sendQuickPrompt('Lập kế hoạch ôn tập hiệu quả trong 2 tuần cho học sinh THPT')" class="px-3 py-1 bg-white hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-200 rounded-full text-xs shrink-0 transition-all">
+                                Lộ trình ôn tập
+                            </button>
+                        </div>
+
+                        <div id="ai-chat-messages" class="flex-1 overflow-y-auto p-6 space-y-4 bg-slate-50/40">
+                            <div class="flex items-start gap-3 max-w-2xl">
+                                <div class="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 mt-1">
+                                    <i data-lucide="bot" class="w-4 h-4"></i>
+                                </div>
+                                <div class="bg-white p-4 rounded-2xl rounded-tl-none border border-slate-200/80 shadow-sm text-sm text-slate-700 leading-relaxed">
+                                    Xin chào! Mình là <strong>Gia sư AI của N-CLASS</strong>. Bạn cần giải đáp bài tập, ôn từ vựng/ngữ pháp <strong>Tiếng Anh 12 Global Success</strong> hay tóm tắt tài liệu nào?
+                                </div>
+                            </div>
+                        </div>
+
+                        <form id="ai-chat-form" class="p-4 bg-white border-t border-slate-200/80 flex items-center gap-3">
+                            <input type="text" id="ai-chat-input" placeholder="Nhập câu hỏi học tập của bạn..." required class="flex-1 px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white transition-all">
+                            <button type="submit" class="px-5 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm rounded-xl shadow-sm flex items-center gap-2 transition-all">
+                                <span>Gửi</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- 6. FLASHCARD HỌC TỪ VỰNG 3D -->
+                <section id="view-flashcards" class="view-section hidden space-y-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <h2 class="text-lg font-bold text-slate-800">Flashcard Học Từ Vựng 3D</h2>
+                            <p class="text-xs text-slate-500">Chạm vào thẻ để lật 3D xem nghĩa, phiên âm và ví dụ — hỗ trợ đồng bộ từ Tiếng Anh 12</p>
+                        </div>
+                        <button type="button" onclick="openAddFlashcardModal()" class="px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm rounded-xl shadow-sm flex items-center justify-center gap-2">
+                            <i data-lucide="plus-circle" class="w-4 h-4"></i> Thêm thẻ mới
+                        </button>
+                    </div>
+
+                    <div class="max-w-xl mx-auto space-y-6">
+                        <div class="flex items-center justify-between text-xs font-semibold text-slate-500 px-2">
+                            <span id="fc-counter">Thẻ 1 / 4</span>
+                            <span id="fc-status-badge" class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-700">Cần ôn lại</span>
+                        </div>
+
+                        <div class="perspective-1000 h-72 cursor-pointer" onclick="flipFlashcard()">
+                            <div id="fc-inner" class="relative w-full h-full transform-style-3d">
+                                <div class="absolute inset-0 backface-hidden bg-white rounded-3xl border-2 border-indigo-100 shadow-lg p-8 flex flex-col items-center justify-center text-center">
+                                    <span id="fc-category" class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full mb-4">Tiếng Anh Học Thuật</span>
+                                    <h3 id="fc-front" class="text-3xl sm:text-4xl font-bold text-slate-800 mb-2">Perseverance</h3>
+                                    <p id="fc-phonetic" class="text-sm text-slate-400 font-mono">/ˌpɜː.sɪˈvɪə.rəns/</p>
+                                    <span class="mt-6 text-xs text-slate-400 flex items-center gap-1">
+                                        <i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i> Chạm để lật thẻ xem nghĩa
+                                    </span>
+                                </div>
+                                <div class="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-indigo-600 to-blue-700 text-white rounded-3xl shadow-lg p-8 flex flex-col items-center justify-center text-center">
+                                    <span class="text-xs uppercase tracking-wider text-indigo-200 mb-2">Nghĩa & Ví dụ</span>
+                                    <h4 id="fc-back" class="text-2xl font-bold mb-3">Sự kiên trì, bền bỉ</h4>
+                                    <p id="fc-example" class="text-sm text-indigo-100 italic bg-white/10 p-3 rounded-xl">
+                                        "Perseverance is the key to mastering any new skill."
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-3">
+                            <button type="button" onclick="prevFlashcard()" class="p-3 bg-white hover:bg-slate-100 border border-slate-200 rounded-xl text-slate-700 transition-all" aria-label="Thẻ trước">
+                                <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                            </button>
+                            <div class="flex items-center gap-3 flex-1 justify-center">
+                                <button type="button" onclick="markFlashcard(false)" class="flex-1 py-3 px-4 bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200 font-semibold text-xs sm:text-sm rounded-xl transition-all flex items-center justify-center gap-1.5">
+                                    <i data-lucide="refresh-ccw" class="w-4 h-4"></i> Cần ôn lại
+                                </button>
+                                <button type="button" onclick="markFlashcard(true)" class="flex-1 py-3 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm rounded-xl shadow-sm transition-all flex items-center justify-center gap-1.5">
+                                    <i data-lucide="check" class="w-4 h-4"></i> Đã thuộc
+                                </button>
+                            </div>
+                            <button type="button" onclick="nextFlashcard()" class="p-3 bg-white hover:bg-slate-100 border border-slate-200 rounded-xl text-slate-700 transition-all" aria-label="Thẻ tiếp theo">
+                                <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 7. QUẢN LÝ MỤC TIÊU HỌC TẬP -->
+                <section id="view-goals" class="view-section hidden space-y-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <h2 class="text-lg font-bold text-slate-800">Quản Lý Mục Tiêu Học Tập</h2>
+                            <p class="text-xs text-slate-500">Thiết lập mục tiêu theo tuần/kỳ và theo dõi tiến độ hoàn thành</p>
+                        </div>
+                        <button type="button" onclick="openAddGoalModal()" class="px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm rounded-xl shadow-sm flex items-center justify-center gap-2">
+                            <i data-lucide="plus" class="w-4 h-4"></i> Thêm mục tiêu
+                        </button>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm font-bold text-slate-700">Tiến độ hoàn thành mục tiêu</span>
+                            <span id="goals-overall-percent" class="text-sm font-bold text-indigo-600">33%</span>
+                        </div>
+                        <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                            <div id="goals-overall-bar" class="h-full bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full transition-all duration-500" style="width: 33%"></div>
+                        </div>
+                    </div>
+
+                    <div id="goals-list" class="space-y-3"></div>
+                </section>
+
+                <!-- 8. BẢNG XẾP HẠNG HỌC TẬP -->
+                <section id="view-leaderboard" class="view-section hidden space-y-6">
+                    <div class="bg-gradient-to-r from-slate-900 to-indigo-950 text-white p-6 sm:p-8 rounded-3xl shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                        <div>
+                            <span class="px-3 py-1 bg-amber-500/20 text-amber-300 border border-amber-400/30 rounded-full text-xs font-semibold">Cập nhật XP & Streak</span>
+                            <h2 class="text-2xl font-bold mt-2 mb-1">Bảng Xếp Hạng Học Tập N-CLASS</h2>
+                            <p class="text-xs sm:text-sm text-slate-300">Hoàn thành trắc nghiệm, thuộc flashcard và hoàn thành mục tiêu để tăng XP.</p>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white/10 px-5 py-3 rounded-2xl border border-white/10">
+                            <i data-lucide="trophy" class="w-8 h-8 text-amber-400"></i>
+                            <div>
+                                <span class="block text-[11px] text-slate-300">XP của bạn</span>
+                                <span id="lb-my-xp" class="text-xl font-bold text-white">1,250 XP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-slate-50 border-b border-slate-200/80 text-xs font-semibold text-slate-500 uppercase">
+                                        <th class="py-3.5 px-6">Hạng</th>
+                                        <th class="py-3.5 px-6">Học viên</th>
+                                        <th class="py-3.5 px-6">Streak</th>
+                                        <th class="py-3.5 px-6 text-right">Điểm XP</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="leaderboard-tbody" class="divide-y divide-slate-100 text-sm"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 9. TÀI KHOẢN & BẢO MẬT -->
+                <section id="view-account" class="view-section hidden space-y-6">
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm space-y-5">
+                            <div class="flex items-center gap-4">
+                                <div id="profile-avatar-lg" class="w-16 h-16 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-bold text-2xl shadow-md">
+                                    MA
+                                </div>
+                                <div>
+                                    <h3 id="profile-display-name" class="font-bold text-lg text-slate-800">Minh Anh</h3>
+                                    <p id="profile-email" class="text-xs text-slate-500">minhanh@nclass.edu.vn</p>
+                                    <span class="inline-block mt-1 px-2.5 py-0.5 bg-emerald-50 text-emerald-700 text-[11px] font-semibold rounded-full border border-emerald-200">
+                                        Phiên học tập bảo mật
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="pt-4 border-t border-slate-100 space-y-3 text-xs">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-500">Mã định danh phiên:</span>
+                                    <span id="profile-uid" class="font-mono text-slate-700 font-medium truncate max-w-[160px]">nclass_local_session</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-500">Chuẩn SEO tìm kiếm:</span>
+                                    <span class="text-blue-600 font-semibold">Meta + Open Graph + JSON-LD</span>
+                                </div>
+                            </div>
+
+                            <div class="pt-2 flex flex-col gap-2">
+                                <button type="button" onclick="openAuthModal('login')" class="w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs rounded-xl transition-all">
+                                    Đăng nhập tài khoản
+                                </button>
+                                <button type="button" onclick="openAuthModal('register')" class="w-full py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs rounded-xl transition-all">
+                                    Đăng ký tài khoản mới
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-2 bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm space-y-5">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                                    <i data-lucide="shield-check" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-slate-800">Bảo Mật & Xuất bản Công khai trên Google</h3>
+                                    <p class="text-xs text-slate-500">Cơ chế bảo vệ dữ liệu và cấu hình lập chỉ mục tìm kiếm</p>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                                    <h4 class="font-semibold text-sm text-slate-800 mb-1 flex items-center gap-2">
+                                        <i data-lucide="lock" class="w-4 h-4 text-indigo-600"></i> Chống XSS & Kiểm duyệt tệp
+                                    </h4>
+                                    <p class="text-xs text-slate-600 leading-relaxed">
+                                        Mọi đầu vào người dùng được mã hóa thực thể HTML trước khi hiển thị; tệp tải lên được kiểm tra phần mở rộng (.pdf, .doc, .docx) và giới hạn dung lượng.
+                                    </p>
+                                </div>
+                                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                                    <h4 class="font-semibold text-sm text-slate-800 mb-1 flex items-center gap-2">
+                                        <i data-lucide="globe" class="w-4 h-4 text-blue-600"></i> Sẵn sàng xuất hiện trên Google
+                                    </h4>
+                                    <p class="text-xs text-slate-600 leading-relaxed">
+                                        Đã tích hợp thẻ Meta SEO, Canonical, Open Graph và dữ liệu có cấu trúc JSON-LD (<code class="text-indigo-700">EducationalOrganization</code>). Khi triển khai lên tên miền HTTPS và khai báo Google Search Console, trang sẽ được Google lập chỉ mục.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div>
+                                <span class="block text-xs font-semibold text-slate-700 mb-2">Mẫu tệp <code class="text-indigo-700">robots.txt</code> & <code class="text-indigo-700">sitemap.xml</code> khi đưa lên hosting:</span>
+                                <pre class="bg-slate-900 text-emerald-400 p-4 rounded-xl text-[11px] font-mono overflow-x-auto leading-relaxed">User-agent: *
+Allow: /
+Sitemap: https://nclass.edu.vn/sitemap.xml</pre>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+
+            <!-- Footer công khai chuẩn SEO -->
+            <footer class="bg-white border-t border-slate-200/80 px-4 sm:px-8 py-5 text-xs text-slate-500">
+                <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <p>© 2026 <strong class="text-slate-700">N-CLASS</strong> — Nền tảng học tập trực tuyến công khai bằng tiếng Việt. Chuẩn SEO & Bảo mật.</p>
+                    <div class="flex items-center gap-4">
+                        <button type="button" onclick="switchTab('english12')" class="hover:text-indigo-600 font-medium">Tiếng Anh 12 Global Success</button>
+                        <button type="button" onclick="switchTab('documents')" class="hover:text-indigo-600 font-medium">Kho tài liệu</button>
+                        <button type="button" onclick="switchTab('account')" class="hover:text-indigo-600 font-medium">Bảo mật</button>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        // =========================================================================
+        // 1. BẢO MẬT CHỐNG XSS & TIỆN ÍCH GIAO DIỆN
+        // =========================================================================
+        function escapeHTML(str) {
+            if (typeof str !== 'string') return '';
+            return str.replace(/[&<>'"]/g, tag => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                "'": '&#39;',
+                '"': '&quot;'
+            }[tag] || tag));
+        }
+
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const palette = {
+                success: 'bg-emerald-600 text-white',
+                error: 'bg-rose-600 text-white',
+                info: 'bg-indigo-600 text-white'
+            };
+            toast.className = `${palette[type] || palette.info} px-4 py-3 rounded-xl shadow-lg text-xs sm:text-sm font-medium pointer-events-auto transform transition-all duration-300 translate-y-2 opacity-0`;
+            toast.textContent = message;
+            container.appendChild(toast);
+            requestAnimationFrame(() => {
+                toast.classList.remove('translate-y-2', 'opacity-0');
+            });
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        // =========================================================================
+        // 2. DỮ LIỆU TRẠNG THÁI N-CLASS (BAO GỒM TIẾNG ANH 12 GLOBAL SUCCESS)
+        // =========================================================================
+        const state = {
+            userProfile: {
+                name: 'Minh Anh',
+                email: 'minhanh@nclass.edu.vn',
+                xp: 1250,
+                streak: 7,
+                subjects: {
+                    'Toán học': 8.8,
+                    'Tiếng Anh': 9.1,
+                    'Hóa học': 8.2,
+                    'Ngữ văn': 8.4
+                }
+            },
+            globalSuccess12: [
+                {
+                    id: 'gs-u1',
+                    unit: 'Unit 1',
+                    title: 'Unit 1: Life stories we admire',
+                    viTitle: 'Những câu chuyện cuộc đời đáng ngưỡng mộ',
+                    grammarTitle: 'Past simple vs. Past continuous (Quá khứ đơn & Quá khứ tiếp diễn)',
+                    grammarFormula: '• Hành động đang xảy ra (was/were + V-ing) bị hành động khác xen vào (V2/ed).\n• Hai hành động diễn ra song song: While + S + was/were + V-ing, S + was/were + V-ing.',
+                    category: 'Từ vựng & Phiên âm',
+                    docFormat: 'PDF',
+                    vocab: [
+                        { word: 'admire', pos: '(v)', ipa: '/ədˈmaɪə(r)/', meaning: 'ngưỡng mộ, khâm phục', example: 'We all admire her dedication to science.' },
+                        { word: 'resistance', pos: '(n)', ipa: '/rɪˈzɪstəns/', meaning: 'sự kháng cự, kháng chiến', example: 'The resistance war lasted for many years.' },
+                        { word: 'devote', pos: '(v)', ipa: '/dɪˈvəʊt/', meaning: 'cống hiến, dành hết tâm huyết', example: 'He devoted his life to community education.' },
+                        { word: 'achievement', pos: '(n)', ipa: '/əˈtʃiːvmənt/', meaning: 'thành tựu, thành tích', example: 'Her scientific achievement inspired millions of students.' }
+                    ],
+                    writingSample: 'Viết bài tiểu sử (150–180 từ) về một nhân vật truyền cảm hứng hoặc anh hùng dân tộc mà em ngưỡng mộ.'
+                },
+                {
+                    id: 'gs-u2',
+                    unit: 'Unit 2',
+                    title: 'Unit 2: A multicultural world',
+                    viTitle: 'Một thế giới đa văn hóa',
+                    grammarTitle: 'Articles: a, an, the & zero article (Mạo từ)',
+                    grammarFormula: '• Dùng "the" với danh từ duy nhất, nhạc cụ, đại dương/sông/dãy núi, so sánh nhất.\n• Không dùng mạo từ trước tên quốc gia (trừ UK, US, Philippines), môn thể thao, ngôn ngữ.',
+                    category: 'Ngữ pháp trọng tâm',
+                    docFormat: 'DOCX',
+                    vocab: [
+                        { word: 'diversity', pos: '(n)', ipa: '/daɪˈvɜːsəti/', meaning: 'sự đa dạng', example: 'Cultural diversity enriches modern societies.' },
+                        { word: 'cuisine', pos: '(n)', ipa: '/kwɪˈziːn/', meaning: 'ẩm thực', example: 'Vietnamese cuisine attracts visitors from around the globe.' },
+                        { word: 'identity', pos: '(n)', ipa: '/aɪˈdentəti/', meaning: 'bản sắc văn hóa', example: 'Keeping cultural identity matters in global integration.' },
+                        { word: 'custom', pos: '(n)', ipa: '/ˈkʌstəm/', meaning: 'phong tục, tập quán', example: 'Family reunion during Tet is a cherished custom.' }
+                    ],
+                    writingSample: 'Viết bài nghị luận về tác động của toàn cầu hóa đến bản sắc văn hóa địa phương.'
+                },
+                {
+                    id: 'gs-u3',
+                    unit: 'Unit 3',
+                    title: 'Unit 3: Green living',
+                    viTitle: 'Sống xanh và phát triển bền vững',
+                    grammarTitle: 'Verbs with prepositions & Relative clauses referring to a whole clause',
+                    grammarFormula: '• Động từ đi với giới từ: rely on, care about, apologize for, participate in.\n• Mệnh đề quan hệ dùng ", which" thay thế cho cả mệnh đề đứng trước.',
+                    category: 'Đề kiểm tra & Sách bài tập',
+                    docFormat: 'PDF',
+                    vocab: [
+                        { word: 'decompose', pos: '(v)', ipa: '/ˌdiːkəmˈpəʊz/', meaning: 'phân hủy', example: 'Organic waste decomposes much faster than plastic.' },
+                        { word: 'carbon footprint', pos: '(n.phr)', ipa: '/ˌkɑːbən ˈfʊtprɪnt/', meaning: 'dấu chân carbon', example: 'Cycling helps lower your daily carbon footprint.' },
+                        { word: 'sustainable', pos: '(adj)', ipa: '/səˈsteɪnəbl/', meaning: 'bền vững', example: 'Solar energy is a sustainable power source.' },
+                        { word: 'eco-friendly', pos: '(adj)', ipa: '/ˌiːkəʊ ˈfrendli/', meaning: 'thân thiện với môi trường', example: 'We use eco-friendly packaging at school.' }
+                    ],
+                    writingSample: 'Đề xuất giải pháp giảm rác thải nhựa dùng một lần trong trường học.'
+                },
+                {
+                    id: 'gs-u4',
+                    unit: 'Unit 4',
+                    title: 'Unit 4: Urbanisation',
+                    viTitle: 'Đô thị hóa',
+                    grammarTitle: 'Present perfect & Double comparatives (Hiện tại hoàn thành & So sánh kép)',
+                    grammarFormula: '• Hiện tại hoàn thành: S + have/has + V3/ed (since, for, recently, so far).\n• So sánh kép: The + comparative + S + V, the + comparative + S + V.',
+                    category: 'Ngữ pháp trọng tâm',
+                    docFormat: 'PDF',
+                    vocab: [
+                        { word: 'urbanisation', pos: '(n)', ipa: '/ˌɜːbənaɪˈzeɪʃn/', meaning: 'sự đô thị hóa', example: 'Urbanisation has changed rural and urban life.' },
+                        { word: 'infrastructure', pos: '(n)', ipa: '/ˈɪnfrəstrʌktʃə(r)/', meaning: 'cơ sở hạ tầng', example: 'Modern metro lines upgrade city infrastructure.' },
+                        { word: 'affordable', pos: '(adj)', ipa: '/əˈfɔːdəbl/', meaning: 'giá cả hợp lý, vừa túi tiền', example: 'Affordable housing is essential for young families.' },
+                        { word: 'resident', pos: '(n)', ipa: '/ˈrezɪdənt/', meaning: 'cư dân', example: 'Residents benefit from cleaner public parks.' }
+                    ],
+                    writingSample: 'Mô tả biểu đồ đường thể hiện xu hướng dân số thành thị và nông thôn.'
+                },
+                {
+                    id: 'gs-u5',
+                    unit: 'Unit 5',
+                    title: 'Unit 5: The world of work',
+                    viTitle: 'Thế giới việc làm',
+                    grammarTitle: 'Simple, compound, and complex sentences (Câu đơn, câu ghép, câu phức)',
+                    grammarFormula: '• Câu ghép dùng liên từ kết hợp (for, and, but, or, so) hoặc trạng từ liên kết (however, therefore).\n• Câu phức dùng liên từ phụ thuộc (although, because, since, whereas).',
+                    category: 'Bài mẫu Writing/Speaking',
+                    docFormat: 'DOCX',
+                    vocab: [
+                        { word: 'qualification', pos: '(n)', ipa: '/ˌkwɒlɪfɪˈkeɪʃn/', meaning: 'bằng cấp, trình độ', example: 'She has strong qualifications in data analysis.' },
+                        { word: 'rewarding', pos: '(adj)', ipa: '/rɪˈwɔːdɪŋ/', meaning: 'bổ ích, đáng làm', example: 'Helping students learn is a rewarding job.' },
+                        { word: 'vacancy', pos: '(n)', ipa: '/ˈveɪkənsi/', meaning: 'vị trí tuyển dụng còn trống', example: 'There is a summer internship vacancy.' },
+                        { word: 'nine-to-five', pos: '(adj)', ipa: '/ˌnaɪn tə ˈfaɪv/', meaning: 'giờ hành chính', example: 'Some workers dislike a rigid nine-to-five schedule.' }
+                    ],
+                    writingSample: 'Viết thư xin việc / thực tập ngắn gọn, trang trọng.'
+                },
+                {
+                    id: 'gs-u6',
+                    unit: 'Unit 6',
+                    title: 'Unit 6: Artificial Intelligence',
+                    viTitle: 'Trí tuệ nhân tạo',
+                    grammarTitle: 'Active and passive causatives (Thể sai khiến chủ động & bị động)',
+                    grammarFormula: '• Chủ động: have + O (người) + V | get + O (người) + to V.\n• Bị động: have / get + O (vật) + V3/ed.',
+                    category: 'Từ vựng & Phiên âm',
+                    docFormat: 'PDF',
+                    vocab: [
+                        { word: 'artificial intelligence', pos: '(n.phr)', ipa: '/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/', meaning: 'trí tuệ nhân tạo', example: 'AI supports personalized practice exercises.' },
+                        { word: 'facial recognition', pos: '(n.phr)', ipa: '/ˌfeɪʃl ˌrekəɡˈnɪʃn/', meaning: 'nhận diện khuôn mặt', example: 'Facial recognition speeds up security checks.' },
+                        { word: 'virtual assistant', pos: '(n.phr)', ipa: '/ˌvɜːtʃuəl əˈsɪstənt/', meaning: 'trợ lý ảo', example: 'A virtual assistant reminds you of study tasks.' },
+                        { word: 'automate', pos: '(v)', ipa: '/ˈɔːtəmeɪt/', meaning: 'tự động hóa', example: 'Software can automate repetitive data entry.' }
+                    ],
+                    writingSample: 'Phân tích lợi ích và thách thức của trí tuệ nhân tạo trong giáo dục.'
+                },
+                {
+                    id: 'gs-u7',
+                    unit: 'Unit 7',
+                    title: 'Unit 7: The world of mass media',
+                    viTitle: 'Truyền thông đại chúng',
+                    grammarTitle: 'Adverbial clauses of manner and result (Mệnh đề trạng ngữ chỉ cách thức & kết quả)',
+                    grammarFormula: '• Cách thức: as, as if, as though.\n• Kết quả: so + adj/adv + that + S + V | such + (a/an) + adj + N + that + S + V.',
+                    category: 'Đề kiểm tra & Sách bài tập',
+                    docFormat: 'PDF',
+                    vocab: [
+                        { word: 'mass media', pos: '(n.phr)', ipa: '/ˌmæs ˈmiːdiə/', meaning: 'truyền thông đại chúng', example: 'Digital platforms are key parts of mass media.' },
+                        { word: 'credible', pos: '(adj)', ipa: '/ˈkredəbl/', meaning: 'đáng tin cậy', example: 'Always rely on credible educational sources.' },
+                        { word: 'fact-check', pos: '(v)', ipa: '/ˈfækt tʃek/', meaning: 'kiểm chứng thông tin', example: 'Fact-check news before sharing on social media.' },
+                        { word: 'bias', pos: '(n)', ipa: '/ˈbaɪəs/', meaning: 'sự thiên vị', example: 'Objective reporting minimizes media bias.' }
+                    ],
+                    writingSample: 'So sánh báo in truyền thống và báo điện tử.'
+                },
+                {
+                    id: 'gs-u8',
+                    unit: 'Unit 8',
+                    title: 'Unit 8: Wildlife conservation',
+                    viTitle: 'Bảo tồn động vật hoang dã',
+                    grammarTitle: 'Adverbial clauses of condition and comparison (Mệnh đề điều kiện & so sánh)',
+                    grammarFormula: '• Điều kiện: if, unless, provided that, as long as.\n• So sánh: than, as... as, more/less... than.',
+                    category: 'Ngữ pháp trọng tâm',
+                    docFormat: 'DOCX',
+                    vocab: [
+                        { word: 'endangered', pos: '(adj)', ipa: '/ɪnˈdeɪndʒəd/', meaning: 'có nguy cơ tuyệt chủng', example: 'Endangered animals need strict habitat protection.' },
+                        { word: 'poaching', pos: '(n)', ipa: '/ˈpəʊtʃɪŋ/', meaning: 'nạn săn bắt trái phép', example: 'Anti-poaching patrols protect wildlife reserves.' },
+                        { word: 'habitat loss', pos: '(n.phr)', ipa: '/ˈhæbɪtæt lɒs/', meaning: 'mất môi trường sống', example: 'Habitat loss threatens many forest species.' },
+                        { word: 'biodiversity', pos: '(n)', ipa: '/ˌbaɪəʊdaɪˈvɜːsəti/', meaning: 'đa dạng sinh học', example: 'Wetlands sustain rich local biodiversity.' }
+                    ],
+                    writingSample: 'Viết báo cáo vấn đề - giải pháp về bảo vệ đa dạng sinh học.'
+                },
+                {
+                    id: 'gs-u9',
+                    unit: 'Unit 9',
+                    title: 'Unit 9: Career paths',
+                    viTitle: 'Định hướng nghề nghiệp',
+                    grammarTitle: 'Three-word phrasal verbs (Cụm động từ gồm 3 từ)',
+                    grammarFormula: '• Cấu trúc: Verb + Adverb + Preposition.\n• Thường gặp: look forward to, keep up with, cut down on, get on with, put up with.',
+                    category: 'Từ vựng & Phiên âm',
+                    docFormat: 'PDF',
+                    vocab: [
+                        { word: 'adaptable', pos: '(adj)', ipa: '/əˈdæptəbl/', meaning: 'dễ thích nghi', example: 'Adaptable graduates adjust quickly to new roles.' },
+                        { word: 'passion', pos: '(n)', ipa: '/ˈpæʃn/', meaning: 'niềm đam mê', example: 'Passion helps you stay motivated in your career.' },
+                        { word: 'pursue', pos: '(v)', ipa: '/pəˈsjuː/', meaning: 'theo đuổi', example: 'Many students pursue careers in STEM.' },
+                        { word: 'keep up with', pos: '(phr.v)', ipa: '/kiːp ʌp wɪð/', meaning: 'bắt kịp, theo kịp', example: 'Keep up with new skills through continuous practice.' }
+                    ],
+                    writingSample: 'Thảo luận các yếu tố cân nhắc khi chọn ngành nghề sau THPT.'
+                },
+                {
+                    id: 'gs-u10',
+                    unit: 'Unit 10',
+                    title: 'Unit 10: Lifelong learning',
+                    viTitle: 'Học tập suốt đời',
+                    grammarTitle: 'Reported speech: reporting orders, requests, offers, and advice',
+                    grammarFormula: '• Yêu cầu/Mệnh lệnh: told / asked + O + (not) to V.\n• Lời khuyên/Đề nghị: advised / offered / promised + (not) to V.',
+                    category: 'Bài mẫu Writing/Speaking',
+                    docFormat: 'DOCX',
+                    vocab: [
+                        { word: 'lifelong learning', pos: '(n.phr)', ipa: '/ˌlaɪflɒŋ ˈlɜːnɪŋ/', meaning: 'học tập suốt đời', example: 'Lifelong learning supports personal growth.' },
+                        { word: 'self-motivated', pos: '(adj)', ipa: '/ˌself ˈməʊtɪveɪtɪd/', meaning: 'có tính tự giác cao', example: 'Self-motivated learners set clear weekly goals.' },
+                        { word: 'brush up on', pos: '(phr.v)', ipa: '/brʌʃ ʌp ɒn/', meaning: 'ôn lại, trau dồi lại', example: 'I brush up on vocabulary every evening.' },
+                        { word: 'broaden', pos: '(v)', ipa: '/ˈbrɔːdn/', meaning: 'mở rộng', example: 'Reading widely broadens your knowledge.' }
+                    ],
+                    writingSample: 'Viết bài về lợi ích của học tập suốt đời và thói quen tự học.'
+                },
+                {
+                    id: 'gs-rev',
+                    unit: 'Review',
+                    title: 'Review 1 – 4: Tổng ôn Học kỳ 1 & Học kỳ 2',
+                    viTitle: 'Hệ thống hóa kiến thức Tiếng Anh 12 Global Success',
+                    grammarTitle: 'Tổng hợp toàn bộ ngữ pháp & cấu trúc bài thi THPT',
+                    grammarFormula: '• Ôn tập liên kết các thì, mạo từ, mệnh đề quan hệ, so sánh kép, thể sai khiến, mệnh đề trạng ngữ, cụm động từ 3 từ và câu tường thuật.',
+                    category: 'Đề kiểm tra & Sách bài tập',
+                    docFormat: 'PDF',
+                    vocab: [
+                        { word: 'milestone', pos: '(n)', ipa: '/ˈmaɪlstəʊn/', meaning: 'cột mốc quan trọng', example: 'Graduation is a memorable milestone.' },
+                        { word: 'proficiency', pos: '(n)', ipa: '/prəˈfɪʃnsi/', meaning: 'sự thành thạo', example: 'Language proficiency widens study options.' }
+                    ],
+                    writingSample: 'Tổng ôn Review 1 – Review 4 bám sát khung chương trình GDPT 2018.'
+                }
+            ],
+            documents: [
+                { id: 'doc1', title: 'Chuyên đề Hàm số & Đạo hàm nâng cao', subject: 'Toán học', type: 'PDF', size: '2.4 MB', author: 'Thầy Nguyễn Hoàng', summary: 'Tổng hợp lý thuyết khảo sát hàm số, cực trị và bài tập trắc nghiệm có lời giải chi tiết.' },
+                { id: 'doc2', title: 'Tổng hợp Từ vựng & Ngữ pháp Tiếng Anh 12 Global Success (Unit 1 - 10)', subject: 'Tiếng Anh', type: 'DOCX', size: '1.8 MB', author: 'Cô Lan Hương', summary: 'Bảng từ vựng IPA, cụm động từ 3 từ và công thức ngữ pháp 10 Unit chương trình GDPT 2018.' },
+                { id: 'doc3', title: 'Sơ đồ tư duy Phản ứng Oxi hóa - Khử', subject: 'Hóa học', type: 'PDF', size: '3.2 MB', author: 'Thầy Trần Minh', summary: 'Phương pháp cân bằng electron và phân loại bài tập hóa học trọng tâm.' },
+                { id: 'doc4', title: 'Kỹ năng phân tích tác phẩm văn học hiện đại', subject: 'Ngữ văn', type: 'DOCX', size: '950 KB', author: 'Cô Thu Hà', summary: 'Dàn ý chi tiết và hệ thống luận điểm nghị luận văn học.' }
+            ],
+            quizzes: [
+                {
+                    id: 'q-gs12',
+                    subject: 'Tiếng Anh',
+                    title: 'Tiếng Anh 12 Global Success (Unit 1 – Unit 10)',
+                    duration: 240,
+                    questions: [
+                        { q: '[Unit 1] While General Vo Nguyen Giap _____ the campaign, people supported the army.', options: ['led', 'was leading', 'leads', 'has led'], ans: 1, exp: 'Hành động đang diễn ra trong quá khứ (was leading) dùng thì Quá khứ tiếp diễn sau While.' },
+                        { q: '[Unit 4] The more crowded the city becomes, _____ the traffic congestion gets.', options: ['the worse', 'the worst', 'worse', 'more badly'], ans: 0, exp: 'So sánh kép: The + comparative + S + V, the + comparative + S + V. So sánh hơn của bad là worse.' },
+                        { q: '[Unit 6] Schools are having smart learning systems _____ to support students.', options: ['install', 'installing', 'installed', 'to install'], ans: 2, exp: 'Thể sai khiến bị động: have + vật + V3/ed (installed).' },
+                        { q: '[Unit 9] Workers should _____ rapid changes to stay adaptable.', options: ['keep up with', 'cut down on', 'look down on', 'run out of'], ans: 0, exp: 'Cụm động từ 3 từ "keep up with" nghĩa là theo kịp, bắt kịp.' },
+                        { q: '[Unit 10] The teacher advised us _____ lifelong learning habits.', options: ['maintain', 'maintaining', 'to maintain', 'maintained'], ans: 2, exp: 'Câu tường thuật lời khuyên: advise + O + to V (to maintain).' }
+                    ]
+                },
+                {
+                    id: 'q1',
+                    subject: 'Toán học',
+                    title: 'Kiểm tra nhanh Đại số & Giải tích',
+                    duration: 180,
+                    questions: [
+                        { q: 'Đạo hàm của hàm số y = x³ - 3x² + 2 là:', options: ['3x² - 6x', '3x² - 3x', 'x² - 6x', '3x² + 6x'], ans: 0, exp: '(x³)\' = 3x² và (-3x²)\' = -6x, đạo hàm hằng số bằng 0.' },
+                        { q: 'Nghiệm của phương trình 2ˣ = 16 là:', options: ['x = 2', 'x = 3', 'x = 4', 'x = 8'], ans: 2, exp: '16 = 2⁴ nên x = 4.' },
+                        { q: 'Giá trị nhỏ nhất của y = x² + 4x + 5 trên ℝ là:', options: ['5', '1', '0', '-1'], ans: 1, exp: 'y = (x + 2)² + 1 ≥ 1 với mọi x ∈ ℝ.' }
+                    ]
+                },
+                {
+                    id: 'q3',
+                    subject: 'Hóa học',
+                    title: 'Kiểm tra nhanh Hóa học Đại cương & Hữu cơ',
+                    duration: 180,
+                    questions: [
+                        { q: 'Kim loại dẫn điện tốt nhất trong các kim loại sau là:', options: ['Vàng (Au)', 'Bạc (Ag)', 'Đồng (Cu)', 'Nhôm (Al)'], ans: 1, exp: 'Thứ tự dẫn điện giảm dần: Ag > Cu > Au > Al > Fe.' },
+                        { q: 'Công thức phân tử của khí Metan là:', options: ['C₂H₄', 'C₂H₂', 'CH₄', 'C₆H₆'], ans: 2, exp: 'Metan là ankan đầu tiên có công thức CH₄.' }
+                    ]
+                }
+            ],
+            schedules: [
+                { id: 's1', day: 'Thứ Hai', time: '19:30 - 21:00', subject: 'Toán học', topic: 'Luyện đề Hàm số & Logarit', completed: true },
+                { id: 's2', day: 'Thứ Tư', time: '20:00 - 21:30', subject: 'Tiếng Anh', topic: 'Luyện kỹ năng Đọc hiểu', completed: false },
+                { id: 's3', day: 'Thứ Sáu', time: '19:00 - 20:30', subject: 'Hóa học', topic: 'Ôn tập Este - Lipit', completed: false }
+            ],
+            flashcards: [
+                { id: 'f1', category: 'Tiếng Anh Học Thuật', front: 'Perseverance', phonetic: '/ˌpɜː.sɪˈvɪə.rəns/', back: 'Sự kiên trì, bền bỉ', example: 'Perseverance is the key to mastering any new skill.', learned: false },
+                { id: 'f2', category: 'Tiếng Anh Học Thuật', front: 'Comprehensive', phonetic: '/ˌkɒm.prɪˈhen.sɪv/', back: 'Toàn diện, bao quát', example: 'N-CLASS provides a comprehensive learning platform.', learned: true },
+                { id: 'f3', category: 'Thuật ngữ Toán học', front: 'Asymptote', phonetic: '/ˈæs.ɪm.təʊt/', back: 'Đường tiệm cận', example: 'Đồ thị hàm phân thức có thể có tiệm cận đứng và tiệm cận ngang.', learned: false },
+                { id: 'f4', category: 'Thuật ngữ Hóa học', front: 'Catalyst', phonetic: '/ˈkæt.əl.ɪst/', back: 'Chất xúc tác', example: 'Chất xúc tác làm tăng tốc độ phản ứng hóa học.', learned: false }
+            ],
+            goals: [
+                { id: 'g1', title: 'Hoàn thành 5 đề trắc nghiệm đạt từ 8.0 điểm trở lên', deadline: 'Cuối tuần này', progress: 80, done: false },
+                { id: 'g2', title: 'Ôn trọn từ vựng Unit 1 - Unit 3 Tiếng Anh 12 Global Success', deadline: 'Thứ Sáu', progress: 100, done: true },
+                { id: 'g3', title: 'Hoàn thành sơ đồ tư duy Hóa học trọng tâm', deadline: 'Tuần tới', progress: 45, done: false }
+            ],
+            leaderboard: [
+                { uid: 'u1', name: 'Nguyễn Trần Bảo Ngọc', streak: 24, xp: 2480 },
+                { uid: 'u2', name: 'Lê Hoàng Nam', streak: 19, xp: 2150 },
+                { uid: 'u3', name: 'Phạm Thùy Linh', streak: 15, xp: 1890 },
+                { uid: 'u4', name: 'Đặng Quốc Khánh', streak: 5, xp: 980 }
+            ]
+        };
+
+        // =========================================================================
+        // 3. ĐIỀU HƯỚNG & CẬP NHẬT GIAO DIỆN NGƯỜI DÙNG
+        // =========================================================================
+        const tabTitles = {
+            'dashboard': 'Tổng quan & Thống kê',
+            'english12': 'Tiếng Anh 12 — Global Success (GDPT 2018)',
+            'documents': 'Kho tài liệu PDF/Word',
+            'quiz': 'Trắc nghiệm tự chấm điểm',
+            'schedule': 'Thời khóa biểu thông minh',
+            'ai-tutor': 'AI Hỗ trợ học tập',
+            'flashcards': 'Flashcard học từ vựng',
+            'goals': 'Quản lý mục tiêu học tập',
+            'leaderboard': 'Bảng xếp hạng học tập',
+            'account': 'Tài khoản & Bảo mật'
+        };
+
+        window.switchTab = function(tabId) {
+            document.querySelectorAll('.view-section').forEach(sec => sec.classList.add('hidden'));
+            const target = document.getElementById(`view-${tabId}`);
+            if (target) target.classList.remove('hidden');
+
+            document.querySelectorAll('.nav-item').forEach(btn => {
+                if (btn.dataset.tab === tabId) {
+                    btn.classList.add('bg-indigo-50', 'text-indigo-700');
+                    btn.classList.remove('text-slate-600');
+                } else {
+                    btn.classList.remove('bg-indigo-50', 'text-indigo-700');
+                    btn.classList.add('text-slate-600');
+                }
+            });
+
+            document.getElementById('page-title').textContent = tabTitles[tabId] || 'N-CLASS';
+            document.getElementById('sidebar').classList.add('-translate-x-full');
+        };
+
+        document.querySelectorAll('.nav-item').forEach(btn => {
+            btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+        });
+
+        document.getElementById('open-sidebar-btn').addEventListener('click', () => {
+            document.getElementById('sidebar').classList.remove('-translate-x-full');
+        });
+        document.getElementById('close-sidebar-btn').addEventListener('click', () => {
+            document.getElementById('sidebar').classList.add('-translate-x-full');
+        });
+        document.getElementById('header-profile-btn').addEventListener('click', () => switchTab('account'));
+
+        function updateUserUI() {
+            const p = state.userProfile;
+            const initials = p.name.split(' ').filter(Boolean).map(w => w[0]).join('').slice(0, 2).toUpperCase() || 'HV';
+            document.getElementById('header-avatar').textContent = initials;
+            document.getElementById('profile-avatar-lg').textContent = initials;
+            document.getElementById('header-username').textContent = p.name;
+            document.getElementById('welcome-name').textContent = p.name;
+            document.getElementById('profile-display-name').textContent = p.name;
+            document.getElementById('profile-email').textContent = p.email;
+
+            document.getElementById('header-streak').textContent = `${p.streak} ngày`;
+            document.getElementById('stat-streak').textContent = `${p.streak} Ngày`;
+            document.getElementById('header-points').textContent = `${p.xp.toLocaleString()} XP`;
+            document.getElementById('stat-xp').textContent = `${p.xp.toLocaleString()} XP`;
+            document.getElementById('lb-my-xp').textContent = `${p.xp.toLocaleString()} XP`;
+
+            const scores = Object.values(p.subjects);
+            const avg = (scores.reduce((a, b) => a + b, 0) / scores.length).toFixed(1);
+            document.getElementById('stat-avg-score').textContent = `${avg} / 10`;
+
+            renderSubjectProgress();
+            renderLeaderboard();
+        }
+
+        // =========================================================================
+        // 4. BIỂU ĐỒ & NĂNG LỰC MÔN HỌC
+        // =========================================================================
+        let chartInstance = null;
+        function initChart() {
+            const ctx = document.getElementById('learningChart').getContext('2d');
+            chartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7', 'CN'],
+                    datasets: [{
+                        label: 'Điểm trung bình',
+                        data: [7.8, 8.2, 8.1, 8.5, 8.7, 9.0, 8.9],
+                        borderColor: '#4f46e5',
+                        backgroundColor: 'rgba(79, 70, 229, 0.12)',
+                        borderWidth: 3,
+                        tension: 0.4,
+                        fill: true,
+                        pointBackgroundColor: '#ffffff',
+                        pointBorderColor: '#4f46e5',
+                        pointRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        y: { min: 5, max: 10, grid: { color: '#f1f5f9' } },
+                        x: { grid: { display: false } }
+                    }
+                }
+            });
+        }
+
+        function pushLatestScoreToChart(newScore) {
+            if (!chartInstance) return;
+            const ds = chartInstance.data.datasets[0].data;
+            ds[ds.length - 1] = Number(newScore);
+            chartInstance.update();
+        }
+
+        function renderSubjectProgress() {
+            const container = document.getElementById('subject-progress-list');
+            const colors = ['bg-blue-600', 'bg-indigo-600', 'bg-emerald-500', 'bg-amber-500'];
+            let idx = 0;
+            container.innerHTML = Object.entries(state.userProfile.subjects).map(([subj, score]) => {
+                const color = colors[idx++ % colors.length];
+                const pct = Math.min(100, Math.round(score * 10));
+                return `
+                    <div>
+                        <div class="flex justify-between text-xs font-semibold mb-1.5">
+                            <span class="text-slate-700">${escapeHTML(subj)}</span>
+                            <span class="text-slate-900">${score.toFixed(1)} / 10</span>
+                        </div>
+                        <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                            <div class="h-full ${color} rounded-full transition-all duration-500" style="width: ${pct}%"></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // =========================================================================
+        // 5. TIẾNG ANH 12 - GLOBAL SUCCESS (GDPT 2018)
+        // =========================================================================
+        function renderGlobalSuccess12() {
+            const search = document.getElementById('gs12-search').value.trim().toLowerCase();
+            const unitFilter = document.getElementById('gs12-filter-unit').value;
+            const catFilter = document.getElementById('gs12-filter-category').value;
+
+            const filtered = state.globalSuccess12.filter(item => {
+                const vocabMatch = item.vocab.some(v => v.word.toLowerCase().includes(search) || v.meaning.toLowerCase().includes(search));
+                const matchSearch = !search ||
+                    item.title.toLowerCase().includes(search) ||
+                    item.viTitle.toLowerCase().includes(search) ||
+                    item.grammarTitle.toLowerCase().includes(search) ||
+                    vocabMatch;
+                const matchUnit = unitFilter === 'ALL' || item.unit === unitFilter;
+                const matchCat = catFilter === 'ALL' || item.category === catFilter;
+                return matchSearch && matchUnit && matchCat;
+            });
+
+            const grid = document.getElementById('gs12-units-grid');
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-12 bg-white rounded-2xl border border-slate-200/80 text-slate-500 text-sm">Không tìm thấy nội dung phù hợp trong Tiếng Anh 12 Global Success.</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 bg-blue-50 text-blue-700 font-bold text-xs rounded-lg border border-blue-200/70">${escapeHTML(item.unit)}</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-600 font-medium text-[11px] rounded-lg">${escapeHTML(item.category)} • ${escapeHTML(item.docFormat)}</span>
+                        </div>
+                        <h3 class="font-bold text-slate-800 text-base sm:text-lg mb-1">${escapeHTML(item.title)}</h3>
+                        <p class="text-xs text-slate-500 mb-3">${escapeHTML(item.viTitle)}</p>
+
+                        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 mb-4">
+                            <span class="block text-[11px] font-bold uppercase tracking-wider text-indigo-600 mb-1">Ngữ pháp trọng tâm</span>
+                            <p class="text-xs font-medium text-slate-700 leading-relaxed">${escapeHTML(item.grammarTitle)}</p>
+                        </div>
+
+                        <div class="flex flex-wrap gap-1.5 mb-5">
+                            ${item.vocab.map(v => `
+                                <span class="px-2.5 py-1 bg-indigo-50/70 text-indigo-700 text-xs font-medium rounded-lg border border-indigo-100">
+                                    ${escapeHTML(v.word)}
+                                </span>
+                            `).join('')}
+                        </div>
+                    </div>
+
+                    <div class="pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                        <button type="button" onclick="openGsUnitDetail('${item.id}')" class="px-3.5 py-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs rounded-xl transition-all flex items-center gap-1.5">
+                            <i data-lucide="eye" class="w-3.5 h-3.5"></i> Học & Tra cứu
+                        </button>
+                        <div class="flex items-center gap-1.5">
+                            <button type="button" onclick="syncGsUnitToFlashcards('${item.id}')" class="px-3 py-2 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold text-xs rounded-xl transition-all">
+                                + Flashcard
+                            </button>
+                            <button type="button" onclick="downloadGsUnitDoc('${item.id}')" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs rounded-xl transition-all">
+                                Tải phiếu
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        document.getElementById('gs12-search').addEventListener('input', renderGlobalSuccess12);
+        document.getElementById('gs12-filter-unit').addEventListener('change', renderGlobalSuccess12);
+        document.getElementById('gs12-filter-category').addEventListener('change', renderGlobalSuccess12);
+
+        window.openGsUnitDetail = function(unitId) {
+            const item = state.globalSuccess12.find(u => u.id === unitId);
+            if (!item) return;
+
+            const vocabRows = item.vocab.map(v => `
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="font-bold text-sm text-indigo-700">${escapeHTML(v.word)}</span>
+                        <span class="text-xs text-slate-500">${escapeHTML(v.pos)}</span>
+                        <span class="text-xs font-mono text-slate-400">${escapeHTML(v.ipa)}</span>
+                    </div>
+                    <p class="text-xs font-semibold text-slate-800 mt-0.5">${escapeHTML(v.meaning)}</p>
+                    <p class="text-[11px] text-slate-500 italic mt-0.5">"${escapeHTML(v.example)}"</p>
+                </div>
+            `).join('');
+
+            openModal(`
+                <div class="p-6 max-h-[85vh] overflow-y-auto space-y-5">
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <span class="px-3 py-1 bg-blue-50 text-blue-700 font-bold text-xs rounded-lg">Tiếng Anh 12 Global Success • ${escapeHTML(item.unit)}</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">${escapeHTML(item.title)}</h3>
+                            <p class="text-xs text-slate-500">${escapeHTML(item.viTitle)}</p>
+                        </div>
+                        <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-600 p-1"><i data-lucide="x" class="w-5 h-5"></i></button>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-indigo-50/70 border border-indigo-100 space-y-1.5">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-indigo-700">1. Ngữ pháp trọng tâm</h4>
+                        <p class="text-sm font-bold text-slate-800">${escapeHTML(item.grammarTitle)}</p>
+                        <p class="text-xs text-slate-700 whitespace-pre-line leading-relaxed">${escapeHTML(item.grammarFormula)}</p>
+                    </div>
+
+                    <div class="space-y-2.5">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-700">2. Từ vựng cốt lõi & Phiên âm IPA</h4>
+                        <div class="space-y-2">${vocabRows}</div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200/70 space-y-1">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-amber-800">3. Gợi ý Writing / Speaking</h4>
+                        <p class="text-xs text-slate-700 leading-relaxed">${escapeHTML(item.writingSample)}</p>
+                    </div>
+
+                    <div class="pt-2 flex flex-wrap items-center justify-end gap-2.5 border-t border-slate-100">
+                        <button type="button" onclick="syncGsUnitToFlashcards('${item.id}'); closeModal();" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs rounded-xl flex items-center gap-1.5">
+                            <i data-lucide="layers" class="w-3.5 h-3.5"></i> Chuyển sang Flashcard 3D
+                        </button>
+                        <button type="button" onclick="downloadGsUnitDoc('${item.id}')" class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs rounded-xl flex items-center gap-1.5">
+                            <i data-lucide="download" class="w-3.5 h-3.5"></i> Tải phiếu (${escapeHTML(item.docFormat)})
+                        </button>
+                    </div>
+                </div>
+            `);
+        };
+
+        window.syncGsUnitToFlashcards = function(unitId) {
+            const item = state.globalSuccess12.find(u => u.id === unitId);
+            if (!item) return;
+
+            let addedCount = 0;
+            item.vocab.forEach(v => {
+                const exists = state.flashcards.some(fc => fc.front.toLowerCase() === v.word.toLowerCase());
+                if (!exists) {
+                    state.flashcards.push({
+                        id: 'fc_gs_' + Date.now() + '_' + addedCount,
+                        category: `Tiếng Anh 12 • ${item.unit}`,
+                        front: v.word,
+                        phonetic: `${v.pos} ${v.ipa}`,
+                        back: v.meaning,
+                        example: v.example,
+                        learned: false
+                    });
+                    addedCount++;
+                }
+            });
+
+            const idx = state.flashcards.findIndex(fc => fc.front.toLowerCase() === item.vocab[0].word.toLowerCase());
+            if (idx !== -1) currentFcIndex = idx;
+            renderFlashcard();
+            switchTab('flashcards');
+            showToast(addedCount > 0 ? `Đã thêm ${addedCount} từ vựng ${item.unit} vào Flashcard 3D!` : `Đã mở bộ từ vựng ${item.unit} trong Flashcard 3D!`, 'success');
+        };
+
+        window.downloadGsUnitDoc = function(unitId) {
+            const item = state.globalSuccess12.find(u => u.id === unitId);
+            if (!item) return;
+
+            const vocabLines = item.vocab.map((v, i) => `${i + 1}. ${v.word} ${v.pos} ${v.ipa}: ${v.meaning}\n   Ví dụ: ${v.example}`).join('\n');
+            const content = `N-CLASS — TIẾNG ANH 12 GLOBAL SUCCESS (GDPT 2018)\n====================================================\n${item.title} (${item.viTitle})\nPhiếu tài liệu: ${item.docFormat}\n\n1. NGỮ PHÁP TRỌNG TÂM:\n${item.grammarTitle}\n${item.grammarFormula}\n\n2. TỪ VỰNG CỐT LÕI:\n${vocabLines}\n\n3. GỢI Ý WRITING / SPEAKING:\n${item.writingSample}`;
+            const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `NCLASS_Anh12_${item.unit.replace(/\s+/g, '')}.txt`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast(`Đang tải phiếu ôn tập ${item.unit}...`, 'success');
+        };
+
+        window.askAiGlobalSuccess = function() {
+            switchTab('ai-tutor');
+            sendQuickPrompt('Tóm tắt các chuyên đề ngữ pháp trọng tâm trong Tiếng Anh 12 Global Success (Unit 1 đến Unit 10) kèm ví dụ.');
+        };
+
+        // =========================================================================
+        // 6. KHO TÀI LIỆU PDF / WORD (CÓ KIỂM DUYỆT ĐỊNH DẠNG & DUNG LƯỢNG)
+        // =========================================================================
+        function renderDocuments() {
+            const search = document.getElementById('doc-search').value.trim().toLowerCase();
+            const subj = document.getElementById('doc-filter-subject').value;
+            const type = document.getElementById('doc-filter-type').value;
+
+            const filtered = state.documents.filter(d => {
+                const matchSearch = !search || d.title.toLowerCase().includes(search) || d.summary.toLowerCase().includes(search);
+                const matchSubj = subj === 'ALL' || d.subject === subj;
+                const matchType = type === 'ALL' || (type === 'DOCX' ? (d.type === 'DOCX' || d.type === 'DOC') : d.type === type);
+                return matchSearch && matchSubj && matchType;
+            });
+
+            const grid = document.getElementById('documents-grid');
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-12 bg-white rounded-2xl border border-slate-200/80 text-slate-500 text-sm">Không tìm thấy tài liệu phù hợp.</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(doc => {
+                const isPdf = doc.type === 'PDF';
+                const badgeClass = isPdf ? 'bg-rose-50 text-rose-600 border-rose-200' : 'bg-blue-50 text-blue-600 border-blue-200';
+                return `
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-1 text-[11px] font-bold rounded-lg border ${badgeClass}">${escapeHTML(doc.type)}</span>
+                                <span class="text-xs font-medium text-slate-400">${escapeHTML(doc.subject)} • ${escapeHTML(doc.size)}</span>
+                            </div>
+                            <h3 class="font-bold text-slate-800 text-base mb-2 line-clamp-2">${escapeHTML(doc.title)}</h3>
+                            <p class="text-xs text-slate-500 line-clamp-3 mb-4 leading-relaxed">${escapeHTML(doc.summary)}</p>
+                        </div>
+                        <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                            <span class="text-[11px] text-slate-400 truncate">Bởi: ${escapeHTML(doc.author)}</span>
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button type="button" onclick="previewDocument('${doc.id}')" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs rounded-lg transition-all">
+                                    Xem trước
+                                </button>
+                                <button type="button" onclick="downloadDocument('${doc.id}')" class="px-3 py-1.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold text-xs rounded-lg transition-all">
+                                    Tải về
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        document.getElementById('doc-search').addEventListener('input', renderDocuments);
+        document.getElementById('doc-filter-subject').addEventListener('change', renderDocuments);
+        document.getElementById('doc-filter-type').addEventListener('change', renderDocuments);
+
+        window.previewDocument = function(id) {
+            const doc = state.documents.find(d => d.id === id);
+            if (!doc) return;
+            openModal(`
+                <div class="p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 bg-indigo-50 text-indigo-700 font-bold text-xs rounded-lg">${escapeHTML(doc.type)} • ${escapeHTML(doc.subject)}</span>
+                        <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800">${escapeHTML(doc.title)}</h3>
+                    <p class="text-xs text-slate-400">Nguồn: ${escapeHTML(doc.author)} • Dung lượng: ${escapeHTML(doc.size)}</p>
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-200/80 text-sm text-slate-700 leading-relaxed">
+                        <strong class="block text-xs uppercase text-slate-400 mb-1">Tóm tắt nội dung:</strong>
+                        ${escapeHTML(doc.summary)}
+                    </div>
+                    <div class="flex justify-end gap-3 pt-2">
+                        <button type="button" onclick="closeModal()" class="px-4 py-2 text-slate-600 text-xs font-semibold">Đóng</button>
+                        <button type="button" onclick="downloadDocument('${doc.id}'); closeModal();" class="px-5 py-2 bg-indigo-600 text-white text-xs font-semibold rounded-xl">Tải tài liệu</button>
+                    </div>
+                </div>
+            `);
+        };
+
+        window.downloadDocument = function(id) {
+            const doc = state.documents.find(d => d.id === id);
+            if (!doc) return;
+            const content = `N-CLASS — KHO TÀI LIỆU HỌC TẬP\nTiêu đề: ${doc.title}\nMôn học: ${doc.subject}\nĐịnh dạng: ${doc.type}\nNgười đăng: ${doc.author}\n\nTóm tắt:\n${doc.summary}`;
+            const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${doc.title.replace(/\s+/g, '_')}.txt`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast(`Đang tải "${doc.title}"...`, 'success');
+        };
+
+        window.openUploadDocModal = function() {
+            openModal(`
+                <form id="upload-doc-form" class="p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-slate-800">Tải lên tài liệu PDF / Word</h3>
+                        <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Tên tài liệu *</label>
+                        <input type="text" id="new-doc-title" required maxlength="160" placeholder="VD: Đề cương ôn tập Toán & Tiếng Anh 12" class="w-full px-3.5 py-2 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Môn học</label>
+                            <select id="new-doc-subject" class="w-full px-3.5 py-2 border border-slate-200 rounded-xl text-sm">
+                                <option value="Toán học">Toán học</option>
+                                <option value="Tiếng Anh">Tiếng Anh</option>
+                                <option value="Hóa học">Hóa học</option>
+                                <option value="Ngữ văn">Ngữ văn</option>
+                                <option value="Vật lý">Vật lý</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Định dạng chọn</label>
+                            <select id="new-doc-type" class="w-full px-3.5 py-2 border border-slate-200 rounded-xl text-sm">
+                                <option value="PDF">PDF (.pdf)</option>
+                                <option value="DOCX">Word (.docx / .doc)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Chọn tệp đính kèm (.pdf, .doc, .docx — tối đa 15MB)</label>
+                        <input type="file" id="new-doc-file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-xs bg-slate-50">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Tóm tắt nội dung *</label>
+                        <textarea id="new-doc-summary" rows="3" required maxlength="500" placeholder="Mô tả nội dung tài liệu..." class="w-full px-3.5 py-2 border border-slate-200 rounded-xl text-sm"></textarea>
+                    </div>
+                    <div class="flex justify-end gap-2 pt-2">
+                        <button type="button" onclick="closeModal()" class="px-4 py-2 text-xs font-semibold text-slate-600">Hủy</button>
+                        <button type="submit" class="px-5 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold rounded-xl">Lưu tài liệu an toàn</button>
+                    </div>
+                </form>
+            `);
+
+            document.getElementById('upload-doc-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const fileInput = document.getElementById('new-doc-file');
+                let docType = document.getElementById('new-doc-type').value;
+                let sizeLabel = '1.5 MB';
+
+                if (fileInput.files && fileInput.files[0]) {
+                    const f = fileInput.files[0];
+                    const lowerName = f.name.toLowerCase();
+                    const validExt = lowerName.endsWith('.pdf') || lowerName.endsWith('.doc') || lowerName.endsWith('.docx');
+                    if (!validExt) {
+                        showToast('Chỉ chấp nhận tệp PDF (.pdf) hoặc Word (.doc, .docx).', 'error');
+                        return;
+                    }
+                    if (f.size > 15 * 1024 * 1024) {
+                        showToast('Tệp vượt quá giới hạn dung lượng 15MB.', 'error');
+                        return;
+                    }
+                    docType = lowerName.endsWith('.pdf') ? 'PDF' : 'DOCX';
+                    sizeLabel = `${Math.max(0.1, (f.size / (1024 * 1024))).toFixed(1)} MB`;
+                }
+
+                const newDoc = {
+                    id: 'doc_local_' + Date.now(),
+                    title: document.getElementById('new-doc-title').value.trim(),
+                    subject: document.getElementById('new-doc-subject').value,
+                    type: docType,
+                    size: sizeLabel,
+                    author: state.userProfile.name,
+                    summary: document.getElementById('new-doc-summary').value.trim()
+                };
+                state.documents.unshift(newDoc);
+                renderDocuments();
+                closeModal();
+                showToast('Đã thêm tài liệu vào kho N-CLASS!', 'success');
+            });
+        };
+
+        // =========================================================================
+        // 7. TRẮC NGHIỆM TỰ CHẤM ĐIỂM
+        // =========================================================================
+        let activeQuiz = null;
+        let quizTimerInterval = null;
+        let userQuizAnswers = {};
+
+        function renderQuizLobby() {
+            const grid = document.getElementById('quiz-topics-grid');
+            grid.innerHTML = state.quizzes.map(q => `
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-semibold rounded-full">${escapeHTML(q.subject)}</span>
+                        <h3 class="font-bold text-slate-800 text-base mt-3 mb-2">${escapeHTML(q.title)}</h3>
+                        <p class="text-xs text-slate-500 mb-4">${q.questions.length} câu hỏi • Thời gian ${Math.floor(q.duration / 60)} phút</p>
+                    </div>
+                    <button type="button" onclick="startQuiz('${q.id}')" class="w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs rounded-xl transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Bắt đầu làm bài
+                    </button>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        window.startQuiz = function(quizId) {
+            activeQuiz = state.quizzes.find(q => q.id === quizId);
+            if (!activeQuiz) return;
+            userQuizAnswers = {};
+
+            document.getElementById('quiz-lobby').classList.add('hidden');
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-active').classList.remove('hidden');
+
+            document.getElementById('quiz-active-subject').textContent = activeQuiz.subject;
+            document.getElementById('quiz-active-title').textContent = activeQuiz.title;
+
+            document.getElementById('quiz-questions-container').innerHTML = activeQuiz.questions.map((item, idx) => `
+                <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+                    <p class="font-semibold text-sm text-slate-800 mb-3">Câu ${idx + 1}: ${escapeHTML(item.q)}</p>
+                    <div class="space-y-2">
+                        ${item.options.map((opt, optIdx) => `
+                            <label class="flex items-center gap-3 p-3 bg-white rounded-xl border border-slate-200 cursor-pointer hover:border-indigo-400 transition-all">
+                                <input type="radio" name="q_${idx}" value="${optIdx}" onchange="selectQuizOption(${idx}, ${optIdx})" class="text-indigo-600 focus:ring-indigo-500">
+                                <span class="text-xs sm:text-sm text-slate-700">${escapeHTML(opt)}</span>
+                            </label>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+
+            let timeLeft = activeQuiz.duration;
+            clearInterval(quizTimerInterval);
+            updateTimerDisplay(timeLeft);
+            quizTimerInterval = setInterval(() => {
+                timeLeft--;
+                updateTimerDisplay(timeLeft);
+                if (timeLeft <= 0) {
+                    clearInterval(quizTimerInterval);
+                    submitQuiz();
+                }
+            }, 1000);
+        };
+
+        function updateTimerDisplay(sec) {
+            const m = String(Math.floor(Math.max(0, sec) / 60)).padStart(2, '0');
+            const s = String(Math.max(0, sec) % 60).padStart(2, '0');
+            document.getElementById('quiz-timer').textContent = `${m}:${s}`;
+        }
+
+        window.selectQuizOption = function(qIdx, optIdx) {
+            userQuizAnswers[qIdx] = optIdx;
+        };
+
+        window.cancelQuiz = function() {
+            clearInterval(quizTimerInterval);
+            resetQuizLobby();
+        };
+
+        window.resetQuizLobby = function() {
+            document.getElementById('quiz-active').classList.add('hidden');
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-lobby').classList.remove('hidden');
+        };
+
+        window.submitQuiz = function() {
+            clearInterval(quizTimerInterval);
+            if (!activeQuiz) return;
+
+            let correctCount = 0;
+            const total = activeQuiz.questions.length;
+            const expHtml = activeQuiz.questions.map((item, idx) => {
+                const chosen = userQuizAnswers[idx];
+                const isCorrect = chosen === item.ans;
+                if (isCorrect) correctCount++;
+
+                return `
+                    <div class="p-4 rounded-2xl border ${isCorrect ? 'bg-emerald-50/50 border-emerald-200' : 'bg-rose-50/50 border-rose-200'}">
+                        <div class="font-bold text-xs mb-1 ${isCorrect ? 'text-emerald-700' : 'text-rose-700'}">
+                            Câu ${idx + 1}: ${isCorrect ? 'Chính xác' : 'Chưa chính xác'}
+                        </div>
+                        <p class="text-sm font-medium text-slate-800 mb-2">${escapeHTML(item.q)}</p>
+                        <p class="text-xs text-slate-600">Đáp án đúng: <strong class="text-emerald-700">${escapeHTML(item.options[item.ans])}</strong></p>
+                        <p class="text-xs text-slate-500 bg-white p-2.5 rounded-lg border border-slate-200/60 mt-2">
+                            <strong>Giải thích:</strong> ${escapeHTML(item.exp)}
+                        </p>
+                    </div>
+                `;
+            }).join('');
+
+            const score10 = ((correctCount / total) * 10).toFixed(1);
+            const earnedXp = correctCount * 30 + 20;
+
+            state.userProfile.xp += earnedXp;
+            if (state.userProfile.subjects[activeQuiz.subject] !== undefined) {
+                state.userProfile.subjects[activeQuiz.subject] = Number(((state.userProfile.subjects[activeQuiz.subject] + Number(score10)) / 2).toFixed(1));
+            }
+            pushLatestScoreToChart(score10);
+            updateUserUI();
+
+            document.getElementById('result-score').textContent = score10;
+            document.getElementById('result-correct').textContent = `${correctCount} / ${total}`;
+            document.getElementById('result-xp').textContent = `+${earnedXp} XP`;
+            document.getElementById('result-explanations').innerHTML = expHtml;
+
+            document.getElementById('quiz-active').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+            lucide.createIcons();
+            showToast(`Đã chấm xong! Bạn nhận được +${earnedXp} XP`, 'success');
+        };
+
+        // =========================================================================
+        // 8. THỜI KHÓA BIỂU THÔNG MINH
+        // =========================================================================
+        function renderSchedules() {
+            const container = document.getElementById('schedule-list');
+            if (state.schedules.length === 0) {
+                container.innerHTML = `<div class="col-span-full text-center py-10 bg-white rounded-2xl border border-slate-200/80 text-sm text-slate-500">Chưa có lịch học nào. Hãy thêm lịch học mới!</div>`;
+                return;
+            }
+
+            container.innerHTML = state.schedules.map(item => `
+                <div class="bg-white p-5 rounded-2xl border ${item.completed ? 'border-emerald-200 bg-emerald-50/20' : 'border-slate-200/80'} shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-700 font-bold text-xs rounded-lg">${escapeHTML(item.day)}</span>
+                            <span class="text-xs font-mono font-semibold text-slate-500">${escapeHTML(item.time)}</span>
+                        </div>
+                        <h3 class="font-bold text-slate-800 text-base mb-1">${escapeHTML(item.subject)}</h3>
+                        <p class="text-xs text-slate-500 mb-4">${escapeHTML(item.topic)}</p>
+                    </div>
+                    <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <button type="button" onclick="toggleScheduleDone('${item.id}')" class="text-xs font-semibold flex items-center gap-1.5 ${item.completed ? 'text-emerald-600' : 'text-slate-500 hover:text-indigo-600'}">
+                            <i data-lucide="${item.completed ? 'check-circle-2' : 'circle'}" class="w-4 h-4"></i>
+                            <span>${item.completed ? 'Đã hoàn thành' : 'Đánh dấu xong'}</span>
+                        </button>
+                        <button type="button" onclick="deleteSchedule('${item.id}')" class="text-slate-400 hover:text-rose-600 p-1" aria-label="Xóa lịch">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+
+            const nextClass = state.schedules.find(s => !s.completed);
+            if (nextClass) {
+                document.getElementById('upcoming-class-text').textContent = `${nextClass.subject}: ${nextClass.topic} (${nextClass.day}, ${nextClass.time})`;
+            } else {
+                document.getElementById('upcoming-class-text').textContent = 'Bạn đã hoàn thành toàn bộ lịch học đã đặt!';
+            }
+        }
+
+        window.toggleScheduleDone = function(id) {
+            const item = state.schedules.find(s => s.id === id);
+            if (!item) return;
+            item.completed = !item.completed;
+            renderSchedules();
+            if (item.completed) {
+                state.userProfile.xp += 15;
+                updateUserUI();
+                showToast('Đã hoàn thành buổi học (+15 XP)!', 'success');
+            }
+        };
+
+        window.deleteSchedule = function(id) {
+            state.schedules = state.schedules.filter(s => s.id !== id);
+            renderSchedules();
+            showToast('Đã xóa lịch học.', 'info');
+        };
+
+        window.openAddScheduleModal = function() {
+            openModal(`
+                <form id="add-sched-form" class="p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-slate-800">Thêm lịch học mới</h3>
+                        <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Ngày trong tuần</label>
+                            <select id="sched-day" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                                <option>Thứ Hai</option><option>Thứ Ba</option><option>Thứ Tư</option>
+                                <option>Thứ Năm</option><option>Thứ Sáu</option><option>Thứ Bảy</option><option>Chủ Nhật</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Khung giờ *</label>
+                            <input type="text" id="sched-time" required maxlength="40" placeholder="VD: 19:30 - 21:00" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Môn học *</label>
+                        <input type="text" id="sched-subject" required maxlength="60" placeholder="VD: Tiếng Anh 12" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Nội dung buổi học *</label>
+                        <input type="text" id="sched-topic" required maxlength="140" placeholder="VD: Ôn từ vựng & ngữ pháp Unit 6" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div class="flex justify-end gap-2 pt-2">
+                        <button type="button" onclick="closeModal()" class="px-4 py-2 text-xs font-semibold text-slate-600">Hủy</button>
+                        <button type="submit" class="px-5 py-2 bg-indigo-600 text-white text-xs font-semibold rounded-xl">Lưu lịch học</button>
+                    </div>
+                </form>
+            `);
+
+            document.getElementById('add-sched-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                state.schedules.push({
+                    id: 's_' + Date.now(),
+                    day: document.getElementById('sched-day').value,
+                    time: document.getElementById('sched-time').value.trim(),
+                    subject: document.getElementById('sched-subject').value.trim(),
+                    topic: document.getElementById('sched-topic').value.trim(),
+                    completed: false
+                });
+                renderSchedules();
+                closeModal();
+                showToast('Đã thêm lịch học mới!', 'success');
+            });
+        };
+
+        // =========================================================================
+        // 9. AI HỖ TRỢ HỌC TẬP (GEMINI API + PHẢN HỒI DỰ PHÒNG THÔNG MINH)
+        // =========================================================================
+        const chatMessagesEl = document.getElementById('ai-chat-messages');
+        const chatFormEl = document.getElementById('ai-chat-form');
+        const chatInputEl = document.getElementById('ai-chat-input');
+
+        window.sendQuickPrompt = function(text) {
+            chatInputEl.value = text;
+            chatFormEl.dispatchEvent(new Event('submit'));
+        };
+
+        window.clearAiChat = function() {
+            chatMessagesEl.innerHTML = `
+                <div class="flex items-start gap-3 max-w-2xl">
+                    <div class="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 mt-1">
+                        <i data-lucide="bot" class="w-4 h-4"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl rounded-tl-none border border-slate-200/80 shadow-sm text-sm text-slate-700 leading-relaxed">
+                        Đã làm mới cuộc trò chuyện! Bạn cần mình hỗ trợ giải bài tập, ôn Tiếng Anh 12 Global Success hay tóm tắt kiến thức nào?
+                    </div>
+                </div>
+            `;
+            lucide.createIcons();
+        };
+
+        function appendChatBubble(text, isUser = false) {
+            const wrapper = document.createElement('div');
+            wrapper.className = isUser ? 'flex justify-end' : 'flex items-start gap-3 max-w-2xl';
+            if (isUser) {
+                wrapper.innerHTML = `
+                    <div class="bg-indigo-600 text-white px-4 py-3 rounded-2xl rounded-tr-none shadow-sm text-sm max-w-xl leading-relaxed">
+                        ${escapeHTML(text)}
+                    </div>
+                `;
+            } else {
+                const formatted = escapeHTML(text)
+                    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                    .replace(/\n/g, '<br>');
+                wrapper.innerHTML = `
+                    <div class="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 mt-1">
+                        <i data-lucide="bot" class="w-4 h-4"></i>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl rounded-tl-none border border-slate-200/80 shadow-sm text-sm text-slate-700 leading-relaxed">
+                        ${formatted}
+                    </div>
+                `;
+            }
+            chatMessagesEl.appendChild(wrapper);
+            chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
+            lucide.createIcons();
+        }
+
+        function buildLocalStudyHint(query) {
+            const q = query.toLowerCase();
+            if (q.includes('12') || q.includes('global success') || q.includes('anh')) {
+                return "**Gợi ý ôn tập Tiếng Anh 12 Global Success:**\n• **So sánh kép (Unit 4):** The + so sánh hơn + S + V, the + so sánh hơn + S + V.\n• **Thể sai khiến (Unit 6):** Chủ động dùng *have + người + V / get + người + to V*; bị động dùng *have/get + vật + V3/ed*.\n• **Cụm động từ 3 từ (Unit 9):** *keep up with* (bắt kịp), *look forward to* (mong đợi), *cut down on* (cắt giảm).\nBạn có thể chuyển sang mục **Tiếng Anh 12 - Global Success** để tra cứu đầy đủ 10 Unit & Review 1–4.";
+            }
+            if (q.includes('x^2') || q.includes('toán') || q.includes('phương trình')) {
+                return "**Hướng dẫn giải nhanh:**\nVới phương trình bậc hai dạng ax² + bx + c = 0 (a ≠ 0), bạn có thể tính Δ = b² - 4ac hoặc nhẩm nghiệm nếu a + b + c = 0 (có một nghiệm x₁ = 1, nghiệm kia x₂ = c/a) hoặc a - b + c = 0 (x₁ = -1, x₂ = -c/a).";
+            }
+            return "**Gợi ý học tập cùng N-CLASS:**\n1. Chia nhỏ kiến thức theo từng mục tiêu trong **Quản lý mục tiêu**.\n2. Học từ vựng qua **Flashcard 3D** và kiểm tra lại bằng **Trắc nghiệm tự chấm điểm** để tích lũy XP.";
+        }
+
+        async function callGeminiTutor(userQuery) {
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+            const systemPrompt = "Bạn là Gia sư AI của nền tảng học trực tuyến N-CLASS tại Việt Nam. Hãy trả lời bằng tiếng Việt rõ ràng, sư phạm, dễ hiểu.";
+
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] }
+            };
+
+            const delays = [1000, 2000];
+            for (let i = 0; i <= delays.length; i++) {
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (!response.ok) throw new Error('API unavailable');
+                    const data = await response.json();
+                    const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+                    if (reply) return reply;
+                    throw new Error('Empty response');
+                } catch (err) {
+                    if (i === delays.length) {
+                        return buildLocalStudyHint(userQuery);
+                    }
+                    await new Promise(res => setTimeout(res, delays[i]));
+                }
+            }
+        }
+
+        chatFormEl.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const query = chatInputEl.value.trim();
+            if (!query) return;
+
+            appendChatBubble(query, true);
+            chatInputEl.value = '';
+
+            const loadingId = 'ai-loading-' + Date.now();
+            const loadingEl = document.createElement('div');
+            loadingEl.id = loadingId;
+            loadingEl.className = 'flex items-start gap-3 max-w-2xl';
+            loadingEl.innerHTML = `
+                <div class="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 mt-1">
+                    <i data-lucide="bot" class="w-4 h-4"></i>
+                </div>
+                <div class="bg-white px-4 py-3 rounded-2xl rounded-tl-none border border-slate-200/80 text-xs text-slate-500 animate-pulse-soft">
+                    Gia sư AI N-CLASS đang chuẩn bị lời giải...
+                </div>
+            `;
+            chatMessagesEl.appendChild(loadingEl);
+            chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
+            lucide.createIcons();
+
+            const reply = await callGeminiTutor(query);
+            document.getElementById(loadingId)?.remove();
+            appendChatBubble(reply, false);
+        });
+
+        // =========================================================================
+        // 10. FLASHCARD HỌC TỪ VỰNG 3D
+        // =========================================================================
+        let currentFcIndex = 0;
+        let isFcFlipped = false;
+
+        function renderFlashcard() {
+            const list = state.flashcards;
+            if (!list.length) return;
+            const card = list[currentFcIndex];
+
+            isFcFlipped = false;
+            document.getElementById('fc-inner').classList.remove('rotate-y-180');
+
+            document.getElementById('fc-counter').textContent = `Thẻ ${currentFcIndex + 1} / ${list.length}`;
+            document.getElementById('fc-category').textContent = card.category;
+            document.getElementById('fc-front').textContent = card.front;
+            document.getElementById('fc-phonetic').textContent = card.phonetic || '';
+            document.getElementById('fc-back').textContent = card.back;
+            document.getElementById('fc-example').textContent = `"${card.example}"`;
+
+            const badge = document.getElementById('fc-status-badge');
+            if (card.learned) {
+                badge.textContent = 'Đã thuộc';
+                badge.className = 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700';
+            } else {
+                badge.textContent = 'Cần ôn lại';
+                badge.className = 'px-2.5 py-1 rounded-full bg-amber-100 text-amber-700';
+            }
+        }
+
+        window.flipFlashcard = function() {
+            isFcFlipped = !isFcFlipped;
+            document.getElementById('fc-inner').classList.toggle('rotate-y-180', isFcFlipped);
+        };
+
+        window.nextFlashcard = function() {
+            currentFcIndex = (currentFcIndex + 1) % state.flashcards.length;
+            renderFlashcard();
+        };
+
+        window.prevFlashcard = function() {
+            currentFcIndex = (currentFcIndex - 1 + state.flashcards.length) % state.flashcards.length;
+            renderFlashcard();
+        };
+
+        window.markFlashcard = function(learned) {
+            state.flashcards[currentFcIndex].learned = learned;
+            renderFlashcard();
+            if (learned) {
+                state.userProfile.xp += 10;
+                updateUserUI();
+                showToast('Đã đánh dấu thuộc thẻ (+10 XP)!', 'success');
+            } else {
+                showToast('Đã giữ thẻ trong danh sách ôn lại.', 'info');
+            }
+            setTimeout(() => nextFlashcard(), 350);
+        };
+
+        window.openAddFlashcardModal = function() {
+            openModal(`
+                <form id="add-fc-form" class="p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-slate-800">Tạo thẻ Flashcard mới</h3>
+                        <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Chủ đề</label>
+                        <input type="text" id="fc-new-cat" required maxlength="60" value="Tiếng Anh 12 Global Success" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Từ / Thuật ngữ *</label>
+                            <input type="text" id="fc-new-front" required maxlength="80" placeholder="VD: Sustainable" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Phiên âm</label>
+                            <input type="text" id="fc-new-phon" maxlength="60" placeholder="VD: /səˈsteɪnəbl/" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Nghĩa tiếng Việt *</label>
+                        <input type="text" id="fc-new-back" required maxlength="120" placeholder="VD: Bền vững" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Câu ví dụ</label>
+                        <input type="text" id="fc-new-ex" maxlength="160" placeholder="VD: Sustainable energy is important." class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div class="flex justify-end gap-2 pt-2">
+                        <button type="button" onclick="closeModal()" class="px-4 py-2 text-xs font-semibold text-slate-600">Hủy</button>
+                        <button type="submit" class="px-5 py-2 bg-indigo-600 text-white text-xs font-semibold rounded-xl">Thêm thẻ</button>
+                    </div>
+                </form>
+            `);
+
+            document.getElementById('add-fc-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                state.flashcards.push({
+                    id: 'f_' + Date.now(),
+                    category: document.getElementById('fc-new-cat').value.trim(),
+                    front: document.getElementById('fc-new-front').value.trim(),
+                    phonetic: document.getElementById('fc-new-phon').value.trim(),
+                    back: document.getElementById('fc-new-back').value.trim(),
+                    example: document.getElementById('fc-new-ex').value.trim() || 'Ví dụ minh họa học tập.',
+                    learned: false
+                });
+                currentFcIndex = state.flashcards.length - 1;
+                renderFlashcard();
+                closeModal();
+                showToast('Đã thêm thẻ Flashcard mới!', 'success');
+            });
+        };
+
+        // =========================================================================
+        // 11. QUẢN LÝ MỤC TIÊU HỌC TẬP
+        // =========================================================================
+        function renderGoals() {
+            const list = document.getElementById('goals-list');
+            const total = state.goals.length;
+            const doneCount = state.goals.filter(g => g.done).length;
+            const overallPct = total === 0 ? 0 : Math.round((doneCount / total) * 100);
+
+            document.getElementById('goals-overall-percent').textContent = `${overallPct}%`;
+            document.getElementById('goals-overall-bar').style.width = `${overallPct}%`;
+            document.getElementById('stat-goals').textContent = `${doneCount} / ${total}`;
+
+            list.innerHTML = state.goals.map(g => `
+                <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex items-start gap-3.5 flex-1">
+                        <input type="checkbox" ${g.done ? 'checked' : ''} onchange="toggleGoalDone('${g.id}')" class="mt-1 w-5 h-5 rounded-md text-indigo-600 focus:ring-indigo-500 cursor-pointer">
+                        <div class="flex-1">
+                            <h4 class="font-semibold text-sm ${g.done ? 'line-through text-slate-400' : 'text-slate-800'}">${escapeHTML(g.title)}</h4>
+                            <span class="text-xs text-slate-400">Hạn: ${escapeHTML(g.deadline)}</span>
+                            <div class="w-full max-w-md h-2 bg-slate-100 rounded-full overflow-hidden mt-2">
+                                <div class="h-full ${g.done ? 'bg-emerald-500' : 'bg-indigo-600'} rounded-full transition-all" style="width: ${g.done ? 100 : g.progress}%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-end gap-3">
+                        <span class="text-xs font-bold ${g.done ? 'text-emerald-600' : 'text-indigo-600'}">${g.done ? '100%' : g.progress + '%'}</span>
+                        <button type="button" onclick="deleteGoal('${g.id}')" class="text-slate-400 hover:text-rose-600 p-1.5" aria-label="Xóa mục tiêu">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        window.toggleGoalDone = function(id) {
+            const goal = state.goals.find(g => g.id === id);
+            if (!goal) return;
+            goal.done = !goal.done;
+            goal.progress = goal.done ? 100 : 50;
+            renderGoals();
+            if (goal.done) {
+                state.userProfile.xp += 25;
+                updateUserUI();
+                showToast('Hoàn thành mục tiêu (+25 XP)!', 'success');
+            }
+        };
+
+        window.deleteGoal = function(id) {
+            state.goals = state.goals.filter(g => g.id !== id);
+            renderGoals();
+            showToast('Đã xóa mục tiêu.', 'info');
+        };
+
+        window.openAddGoalModal = function() {
+            openModal(`
+                <form id="add-goal-form" class="p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-slate-800">Thêm mục tiêu học tập</h3>
+                        <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Nội dung mục tiêu *</label>
+                        <input type="text" id="goal-new-title" required maxlength="150" placeholder="VD: Hoàn thành 10 Unit Tiếng Anh 12 Global Success" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Thời hạn</label>
+                            <input type="text" id="goal-new-deadline" required maxlength="50" value="Tuần này" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Tiến độ ban đầu (%)</label>
+                            <input type="number" id="goal-new-progress" min="0" max="99" value="25" class="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm">
+                        </div>
+                    </div>
+                    <div class="flex justify-end gap-2 pt-2">
+                        <button type="button" onclick="closeModal()" class="px-4 py-2 text-xs font-semibold text-slate-600">Hủy</button>
+                        <button type="submit" class="px-5 py-2 bg-indigo-600 text-white text-xs font-semibold rounded-xl">Lưu mục tiêu</button>
+                    </div>
+                </form>
+            `);
+
+            document.getElementById('add-goal-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                state.goals.unshift({
+                    id: 'g_' + Date.now(),
+                    title: document.getElementById('goal-new-title').value.trim(),
+                    deadline: document.getElementById('goal-new-deadline').value.trim(),
+                    progress: Number(document.getElementById('goal-new-progress').value) || 0,
+                    done: false
+                });
+                renderGoals();
+                closeModal();
+                showToast('Đã thêm mục tiêu mới!', 'success');
+            });
+        };
+
+        // =========================================================================
+        // 12. BẢNG XẾP HẠNG & TÀI KHOẢN / BẢO MẬT
+        // =========================================================================
+        function renderLeaderboard() {
+            const combined = [
+                ...state.leaderboard,
+                { uid: 'me', name: `${state.userProfile.name} (Bạn)`, streak: state.userProfile.streak, xp: state.userProfile.xp, isMe: true }
+            ].sort((a, b) => b.xp - a.xp);
+
+            document.getElementById('leaderboard-tbody').innerHTML = combined.map((user, idx) => {
+                const rank = idx + 1;
+                let badge = `<span class="w-7 h-7 rounded-full bg-slate-100 text-slate-600 font-bold text-xs inline-flex items-center justify-center">${rank}</span>`;
+                if (rank === 1) badge = `<span class="w-7 h-7 rounded-full bg-amber-100 text-amber-700 font-bold text-xs inline-flex items-center justify-center">1</span>`;
+                if (rank === 2) badge = `<span class="w-7 h-7 rounded-full bg-slate-200 text-slate-700 font-bold text-xs inline-flex items-center justify-center">2</span>`;
+                if (rank === 3) badge = `<span class="w-7 h-7 rounded-full bg-orange-100 text-orange-700 font-bold text-xs inline-flex items-center justify-center">3</span>`;
+
+                return `
+                    <tr class="${user.isMe ? 'bg-indigo-50/60 font-semibold' : 'hover:bg-slate-50/80'} transition-colors">
+                        <td class="py-3.5 px-6">${badge}</td>
+                        <td class="py-3.5 px-6 text-slate-800">${escapeHTML(user.name)}</td>
+                        <td class="py-3.5 px-6">
+                            <span class="inline-flex items-center gap-1 text-xs font-medium text-amber-600 bg-amber-50 px-2.5 py-1 rounded-full">
+                                ${escapeHTML(String(user.streak))} ngày
+                            </span>
+                        </td>
+                        <td class="py-3.5 px-6 text-right font-bold text-indigo-600">${user.xp.toLocaleString()} XP</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        window.openAuthModal = function(mode = 'login') {
+            const isLogin = mode === 'login';
+            openModal(`
+                <form id="auth-form" class="p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-slate-800">${isLogin ? 'Đăng nhập N-CLASS' : 'Đăng ký tài khoản N-CLASS'}</h3>
+                        <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+                    </div>
+                    ${!isLogin ? `
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Họ và tên *</label>
+                            <input type="text" id="auth-name" required maxlength="80" placeholder="VD: Trần Minh Quân" class="w-full px-3.5 py-2 border border-slate-200 rounded-xl text-sm">
+                        </div>
+                    ` : ''}
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Email *</label>
+                        <input type="email" id="auth-email" required maxlength="120" placeholder="hocvien@nclass.edu.vn" class="w-full px-3.5 py-2 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Mật khẩu (tối thiểu 8 ký tự) *</label>
+                        <input type="password" id="auth-pass" required minlength="8" placeholder="••••••••" class="w-full px-3.5 py-2 border border-slate-200 rounded-xl text-sm">
+                    </div>
+                    <div class="flex justify-end gap-2 pt-2">
+                        <button type="button" onclick="closeModal()" class="px-4 py-2 text-xs font-semibold text-slate-600">Đóng</button>
+                        <button type="submit" class="px-5 py-2 bg-indigo-600 text-white text-xs font-semibold rounded-xl">
+                            ${isLogin ? 'Đăng nhập' : 'Đăng ký'}
+                        </button>
+                    </div>
+                </form>
+            `);
+
+            document.getElementById('auth-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const email = document.getElementById('auth-email').value.trim();
+                const nameEl = document.getElementById('auth-name');
+                const displayName = nameEl ? nameEl.value.trim() : email.split('@')[0];
+
+                state.userProfile.name = displayName || 'Học viên N-CLASS';
+                state.userProfile.email = email;
+                document.getElementById('profile-uid').textContent = 'uid_' + Math.abs(email.split('').reduce((a, b) => ((a << 5) - a + b.charCodeAt(0)) | 0, 0));
+                updateUserUI();
+                closeModal();
+                showToast(isLogin ? `Đã đăng nhập: ${state.userProfile.name}` : `Đã tạo tài khoản: ${state.userProfile.name}`, 'success');
+            });
+        };
+
+        // =========================================================================
+        // 13. MODAL & KHỞI CHẠY ỨNG DỤNG
+        // =========================================================================
+        window.openModal = function(htmlContent) {
+            const backdrop = document.getElementById('modal-backdrop');
+            document.getElementById('modal-content').innerHTML = htmlContent;
+            backdrop.classList.remove('hidden');
+            backdrop.classList.add('flex');
+            lucide.createIcons();
+        };
+
+        window.closeModal = function() {
+            const backdrop = document.getElementById('modal-backdrop');
+            backdrop.classList.add('hidden');
+            backdrop.classList.remove('flex');
+        };
+
+        document.getElementById('modal-backdrop').addEventListener('click', (e) => {
+            if (e.target.id === 'modal-backdrop') closeModal();
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            initChart();
+            updateUserUI();
+            renderGlobalSuccess12();
+            renderDocuments();
+            renderQuizLobby();
+            renderSchedules();
+            renderFlashcard();
+            renderGoals();
+            renderLeaderboard();
+        });
+    </script>
+</body>
+</html>
